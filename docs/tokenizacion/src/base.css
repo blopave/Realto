@@ -162,6 +162,7 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-spac
 .meter em{font-style:normal;font-size:var(--text-xs);color:var(--text-secondary);margin-left:6px}
 .tag{display:inline-block;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid var(--border-strong);color:var(--text-secondary);white-space:nowrap}
 .tag--pub{border-color:rgba(74,158,255,.45);color:var(--route-pub-ink);background:var(--route-pub-tint)}
+.tag--new{border-color:rgba(229,178,74,.5);color:var(--brand-ink);background:var(--brand-tint);vertical-align:middle;margin-left:4px}
 .tag--priv{border-color:rgba(201,111,74,.5);color:var(--route-priv-ink);background:var(--route-priv-tint)}
 
 /* diagram: how it works */

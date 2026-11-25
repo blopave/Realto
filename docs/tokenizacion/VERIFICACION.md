@@ -15,6 +15,43 @@ confirma se marca o queda afuera.
 
 ---
 
+## Actualización 10 · 24/11/2026 (casos de éxito en Argentina y el mundo)
+
+**Qué se hizo:** a pedido del dueño, dos investigadores buscaron casos de éxito nuevos y novedades de los ya incluidos, del 24/09 al 24/11/2026. Cada fuente se abrió y se leyó ese día. Entraron al informe marcados «Nuevo · nov 2026»: hitos (parte V), cuatro casos fuera del ladrillo (parte V), cuatro casos de inmuebles (parte VI), tres casos argentinos, dos hitos locales y tres filas de la región (parte VIII). La fecha de corte del resto del informe sigue siendo 24/09/2026. Los informes completos de los investigadores, con cada URL, quedaron como material de trabajo; acá va lo que entró.
+
+**Texto nuevo auditado:**
+
+| Afirmación | Fuente | Nivel | Veredicto |
+| --- | --- | --- | --- |
+| DTCC lanza su servicio el 28/10/2026: 34 valores, 20 participantes (JPMorgan, Citi, Bank of America, Morgan Stanley…) | Ledger Insights; MarketsMedia (texto de la DTCC) | B+B | Confirmado. Se corrigió el hito de jul 2026, que decía «se lanza en octubre» |
+| BlackRock HKD Digital Liquidity Fund, abierto a minoristas, USD 100M al 20/11/2026, con Standard Chartered y Ant International | The Block; The Cryptonomist (24/11/2026) | B+B | Confirmado |
+| Mercado: USD 41.190M en circulación y USD 451.580M representados; BUIDL USD 1.550M; USDY USD 2.370M | RWA.xyz (24/11/2026) | A | Confirmado. Sin motivo para la baja de BUIDL: no se infiere. BENJI (+103% en 30 días sin explicación) quedó afuera |
+| SDX: más de CHF 1.000M en bonos digitales (may 2024); UBS CHF 375M (2022); Banco Mundial CHF 200M; emisores nombrados | SIX, comunicados | A | Confirmado |
+| Figure: USD 27.150M representados; USD 5.800M operados en Q3 2026 (+135%); salida a bolsa por USD 787,5M | RWA.xyz; comunicado Q3 2026; HousingWire y SiliconANGLE | A / B+B | Confirmado. Valuación y «mayor prestamista» quedaron afuera |
+| Maple: USD 36M impagos en dic 2022 por FTX, ~80% de pérdida en el fondo más golpeado; USD 1.000M en crédito al 24/11/2026 | The Block; CoinDesk; RWA.xyz | B+B / A | Confirmado |
+| Apollo ACRED: USD 76,5M, 60 tenedores, mínimo USD 50.000; JPMorgan MONY: USD 53,3M, 5 tenedores, compra de USD 1M | RWA.xyz; J.P. Morgan AM | A | Confirmado |
+| Groma: USD 115M en circulación, 462 tenedores, mínimo USD 1.000, recompra con tope de 5% por trimestre, lista cerrada, ERC-3643; inmuebles en circulación USD 232,67M y representados USD 1.750M | RWA.xyz (24/11/2026) | A | Confirmado. Cifras de propiedades y retorno de la empresa: no se usan |
+| Progmat: ¥452.000M migrados en jul 2026; nació en Mitsubishi UFJ Trust; 53% del mercado | Ledger Insights; The Block | B+B / B | Monto confirmado; el 53% rotulado «según The Block (una sola nota)» |
+| SiriHub: THB 2.400M ofrecidos en 2021, THB 10 por ficha, reventa en la app; SiriHub2 THB 2.490M colocados en 2025 | MGR Online; The Nation; InfoQuest | B+B | Confirmado. El monto final vendido en 2021 no se confirmó y el texto lo dice |
+| Arabia Saudita: primera escritura tokenizada (nov 2025) y primera transferencia de punta a punta (2026) | Ledger Insights; Zawya | B+B | Confirmado como hito, sin montos. La fecha exacta de 2026 no se confirmó; va solo el año. REGA daba error 404 |
+| Prypco: 2.600+ inversores, AED 18,65M en 10 propiedades, reventa desde feb 2026 | Comunicado de Prypco (Zawya) | C | «Según la empresa» |
+| Espacio Añelo: 100% colocado, ticket USD 1.000, cotiza en BYMA y A3 desde el 29/05/2026; 20 departamentos alquilados a petroleras | Mercado; iProfesional | B+B | Confirmado |
+| Espacio Añelo: USD 4.961.000 emitidos; aprobación de la versión digital (Res. RESFC-2026-23599, 22/07/2026) con Volsmart | PAGBAM (estudio asesor), republicado en abogados.com.ar | B, una sola fuente original | Rotulado «según el estudio que asesoró». **Pendiente:** confirmar en la AIF |
+| Bitso: xStocks en Argentina desde el 29/04/2026, 10 activos al lanzar; más de 50 y mínimo USD 5 según Bitso; emisor en Jersey; sin derechos de accionista | Kraken; Mercado; El Cronista | A / B / C | Confirmado; cantidades «según Bitso», derechos «según El Cronista» |
+| Bitso PSAV n.º 164; BYMA Digital Assets n.º 86; Primary X n.º 170; 83 PSAV, 36 con cinco categorías | Registro de PSAV de la CNV (planilla del 24/11/2026) | A | Confirmado (conteo propio sobre la planilla) |
+| BYMA Token Registry: registro de titulares sincronizado con Caja de Valores, sin montos | BYMA | A | Confirmado |
+| RG 1172 (14/10/2026) reordena el régimen de PSAV y los habilita a promocionar valores tokenizados | argentina.gob.ar/cnv; Allende & Brea | A / B | Confirmado. No se citan artículos hasta leer el Boletín Oficial |
+| Lena Buró: ticket desde USD 400 | Ámbito (04/11/2026), dicho de la desarrolladora | C | «Según la desarrolladora» |
+| Vórtx QR (Brasil): Deliberación CVM 875; R$ 182M en cuatro emisiones; Pravaler R$ 60M en 60.000 fichas; Itaú BBA coordina | CVM; InfoMoney; NeoFeed | A / B+B | Confirmado |
+| Mercado Bitcoin: unas 350 emisiones; USD 325M distribuidos en 2025 | InfoMoney (dichos del CFO); informe propio vía Cointelegraph | C | «Según la empresa» |
+| Etherfuse CETES: USD 4,14M, 5.046 tenedores, emisor en EE.UU. | RWA.xyz (24/11/2026) | A | Confirmado |
+
+**Quedó afuera:** BOOSTRY y las cifras del mercado japonés de Nomura (sitio bloqueado), BrickMark, Kin Capital, RedSwan, Blocksquare, Centrifuge, Ensemble, Project Guardian, EURCV y Hamilton Lane (sin resultados verificables o solo cifras de la empresa); la ON de IEB Construcciones (no es tokenizada); la ficha LAND en Ripio (una sola nota); wARS de Ripio (circulación sin dato confiable); BitCow, Costaflores, Liqi, Bricken, Chile y Uruguay (sin casos verificables); cualquier rendimiento (canon §4).
+
+**Pendiente:** confirmar en la AIF el monto de Espacio Añelo y su resolución; identificar qué PSAV se dio de baja (81 + 3 altas ≠ 83); leer la RG 1172 en el Boletín Oficial; abrir los estados contables de ILLA Belgrano al 30/09/2026 para ver si las fichas circulan; investigar KKR, Alemania, India, Bahréin, Polonia y Lituania.
+
+---
+
 ## Actualización 9 · 24/09/2026 (estrategia de venta y corrección de Metro Futuro)
 
 **Qué se hizo:** documento nuevo, `estrategia-venta-inmuebles-tokenizados.pdf`, a pedido del dueño: una estrategia de venta basada en la confianza verificable, pensada para cualquier canal. Tres investigadores relevaron las reglas de publicidad (normas leídas en Infoleg y el Boletín Oficial), los públicos y la confianza, y cómo comunica la competencia (sitios leídos el 24/09/2026 y comparados con el registro de PSAV de la CNV). Todo lo que es lectura propia está rotulado en el documento.
