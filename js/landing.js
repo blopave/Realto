@@ -91,7 +91,7 @@ updateOnScroll();
 
 const HERO_TEXT   = 'lucid';
 const I_LETTER_INDEX = 3;                  /* 0=l, 1=u, 2=c, 3=i, 4=d */
-const HERO_FONT   = 'italic 700 500px "Zodiak", "Times New Roman", serif';
+const HERO_FONT   = window.__heroFont || 'italic 700 500px "Zodiak", "Times New Roman", serif';
 
 /* Densidad del mesh escalada por viewport: en pantallas chicas (<720px de
    ancho) el wordmark ocupa proporcionalmente el mismo espacio, pero renderizar

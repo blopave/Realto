@@ -17,18 +17,6 @@
       "description": "Inmuebles con renta mensual, con escritura y fideicomiso."
     },
     {
-      "id": "bonos",
-      "name": "Bonos",
-      "status": "soon",
-      "description": "Deuda soberana y corporativa argentina."
-    },
-    {
-      "id": "acciones",
-      "name": "Acciones",
-      "status": "soon",
-      "description": "Participación en empresas argentinas."
-    },
-    {
       "id": "franquicias",
       "name": "Franquicias",
       "status": "soon",
