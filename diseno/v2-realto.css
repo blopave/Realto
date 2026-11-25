@@ -1,0 +1,44 @@
+/* v2 · realto — "real" + "to(dos)" unidas, en dos colores.
+   Tipografía redondeada y minimalista (Chillax) en lugar de Zodiak/Switzer.
+   Exploración: el canon sigue siendo lucid + Zodiak hasta que el dueño decida. */
+:root {
+  --font-display: 'Chillax', -apple-system, sans-serif; /* TOKEN NUEVO */
+  --font-body:    'Chillax', -apple-system, sans-serif; /* TOKEN NUEVO */
+}
+/* Sin itálicas: el énfasis lo da el color, no la inclinación. */
+*, *::before, *::after { font-style: normal !important; }
+h1, h2, h3, .tagline, .manifesto__text, .faq-item__q-text { letter-spacing: -0.02em; }
+h2, h3 { font-weight: 600; }
+
+/* Wordmark: real (crema) + to (ámbar), pegadas. */
+.site-header__wordmark, .site-footer__wordmark { font-family: 'Chillax', sans-serif; font-weight: 600; letter-spacing: -0.03em; }
+.wm-to { color: var(--brand); }
+.hero-mesh__text { font-family: 'Chillax', sans-serif; font-weight: 600; font-style: normal; }
+.hero-mesh__text-to { fill: var(--brand); }
+
+/* La bajada: sin el margen pensado para la itálica, más peso. */
+.tagline__word { margin-right: 0; }
+.tagline { font-weight: 700; }
+
+/* Ensamble afinado (nov 2026) — más corto, sin tiempo muerto y sin el
+   cruce turbio: el texto aparece ENCIMA en 260 ms y recién después se van
+   las partes, así nunca hay un estado intermedio grisáceo. */
+.hero-mesh__cell {
+  transition:
+    opacity 360ms ease-out,
+    transform 950ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+  transition-delay: var(--delay, 0ms) !important;
+}
+.hero-brand.is-assembled .hero-mesh__cell { opacity: 1; }
+/* al cristalizar, cada parte crece apenas y se funde con las vecinas:
+   la grilla se vuelve sólida en lugar de "apagarse" */
+.hero-brand.is-materialized .hero-mesh__cell {
+  opacity: 0;
+  transform: translate(0, 0) scale(1.45);
+  transition: transform 340ms cubic-bezier(0.16, 1, 0.3, 1), opacity 180ms linear 200ms !important;
+}
+.hero-mesh__text, .hero-mesh__text-dot { transition: opacity 260ms ease-out !important; }
+
+/* Opciones de efecto: lo que dibuja _efecto/efecto.js se ve sin esperar
+   a la clase .is-materialized. */
+.hero-mesh .hero-fx { opacity: 1 !important; transition: none !important; }

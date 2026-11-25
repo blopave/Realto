@@ -59,6 +59,13 @@ Los tokens (`css/tokens.css`) son la fuente de verdad — nunca se define una
 
 ---
 
+## 2b. Alcance de producto
+
+**Decisión del dueño (24/11/2026): por ahora lucid tokeniza sólo
+Propiedades (real estate) y Franquicias.** Bonos y Acciones salieron de la
+landing y del dashboard (`data/*.json`); sus tokens de color quedan en
+`tokens.css` por si vuelven. Se suman opciones más adelante.
+
 ## 3. Paleta
 
 La única paleta autorizada es la de `css/tokens.css` — "Mercado nocturno":
@@ -189,3 +196,49 @@ Reglas (decisión del dueño, sep 2026):
   tiene elementos clickeables: las fuentes van como notas numeradas.
 - El cómo (editar, generar, exportar a PDF) está en
   `docs/tokenizacion/README.md`.
+
+---
+
+## 10. Exploración de diseño (preview de versiones)
+
+Desde nov 2026 las propuestas de landing se comparan en **`diseno/preview.html`**
+(abrir con `./ver.sh`; `./recargar.sh` recarga la misma pestaña de Chrome).
+Un desplegable de versiones numeradas, mobile 390×844 y desktop 1440×900 lado a
+lado, autorecarga en local y modo presentación con `?p`. Lo sirve
+`diseno/_tools/servir.py` (puerto 4176, sin caché).
+
+- Cada versión es `diseno/vN-nombre.html` + su `.css` (y `.js` si hace falta),
+  enlaza `../css/tokens.css` y usa **sólo el copy de `index.html`**: la
+  exploración es de diseño, no de contenido.
+- Al borrar una versión se borra entera y se renumeran las que quedan.
+- Las versiones salen de la investigación sobre blockchain y tokenización en
+  el mundo (`docs/tokenizacion/`), no de otros proyectos: de Bale Aloe o Gonz
+  se toma sólo la forma de trabajar (preview, versiones, mobile + desktop).
+- **Comunicar la tokenización sin tecnicismos de blockchain** (decisión del
+  dueño, 24/11/2026): ni en palabras ni en imágenes (bloques, cadenas, nodos,
+  redes, píxeles, "gemelo digital"). Ideas cotidianas: un edificio, un local,
+  partes iguales, muchos dueños, tu parte, la renta que llega.
+- **Nuevo piso (25/11/2026), sólo dos versiones y sin selectores de
+  exploración** (el dueño sacó los de tipografía, efecto y fondo):
+  1. Original (`../index.html`): el canon, intacto (lucid, Zodiak + Switzer,
+     ensamble en grilla).
+  2. realto (`v2-realto`): "real" crema + "to" ámbar (real + to·dos), en
+     **Chillax** (600 wordmark; ya fijada en su css/js/html). Entrada "Se
+     completa entre todos" (contorno que se llena por partes en orden
+     salteado; la parte de marca cierra) — `diseno/_efecto/efecto.js`, por
+     defecto. Fondo: degradé + luz ámbar que se enciende detrás de "to" al
+     completarse + grano finísimo — `diseno/_fondo/fondo.js`, por defecto.
+     Abajo sólo "deslizá ↓" (la frase NO va en el home: es la sección
+     siguiente). Sin sello Compromiso, sin "Manifiesto · 2026", sin "Muy
+     pronto" ni forms por mundo. Nombre no decidido; REALTO tiene marca en
+     INPI cl. 36 (acta 4637701).
+- `diseno/_tipo/tipo.js` (Chillax para páginas de `diseno/`) y los otros
+  efectos/fondos siguen en sus archivos por si se retoman, pero no hay
+  desplegables. Al decidir, la tipografía pasa a `tokens.css` y §2.
+- Borradas: Pliego, Libro de registro y Título con cupones (estética de otros
+  proyectos); La cadena y La red (tecnicismo de blockchain); Tu parte, Entre
+  muchos y La renta; realo y la página de prueba de nombres (25/11/2026, por
+  decisión del dueño).
+- Hay tokens declarados localmente en cada versión con `/* TOKEN NUEVO */`
+  (tintas navy sobre papel, sombra de papel, grano). Si una versión se elige,
+  se consolidan en `tokens.css`.
