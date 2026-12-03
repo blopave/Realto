@@ -191,7 +191,7 @@ def fuentes_html():
         out.append(f'<div class="src-group"><p class="src-k"><span>{html.escape(num)}</span>{html.escape(title)}</p><ol>{lis}</ol></div>')
     out.append('      </div>\n    </section>\n')
     return '\n'.join(out)
-def build(body_path,title,footer,out,mode='chapter',letra='K',theme='dark',header='Tokenización, de punta a punta',kind='Guía de formación',bodycls=''):
+def build(body_path,title,footer,out,mode='chapter',letra='K',theme='dark',header='Tokenización, de punta a punta',kind='Informe de formación',bodycls=''):
     global FUENTES_LETRA
     FUENTES.clear(); FUENTES_LETRA=letra
     b=R(body_path)
@@ -234,7 +234,7 @@ def build(body_path,title,footer,out,mode='chapter',letra='K',theme='dark',heade
     open(out,'w',encoding='utf-8').write(page)
     print(out, len(page), page.count('<a '))
 DOCS=[
-    ('informe.body.html','Tokenización, de punta a punta','realto · Guía de tokenización','informe-tokenizacion-realto.html','end','G','paper'),
+    ('informe.body.html','Tokenización, de punta a punta','realto · Informe de tokenización','informe-tokenizacion-realto.html','end','G','paper'),
     ('breve.body.html','Cómo se tokeniza un activo','realto · En breve','tokenizacion-en-breve-realto.html','end','G','paper','Cómo se tokeniza un activo','En breve','brief'),
 ]
 if __name__=='__main__':

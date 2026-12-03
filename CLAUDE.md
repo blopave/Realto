@@ -155,7 +155,7 @@ Palermo · Q4 2026" es un compromiso, no una afirmación regulatoria).
 │   ├── og.svg          # Open Graph — fuente vectorial
 │   └── og.png          # Open Graph 1200×630 rasterizado
 └── docs/
-    └── tokenizacion/   # Guía de tokenización (ver §9)
+    └── tokenizacion/   # Informe y breve de tokenización (ver §9)
         ├── informe-tokenizacion-realto.pdf
         └── src/        # Fuente HTML + build.py que genera los documentos
 ```

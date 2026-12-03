@@ -2,9 +2,9 @@
 
 **El documento principal es el informe `informe-tokenizacion-realto.pdf`** («Tokenización, de punta a punta»): el mundo, Argentina, cómo se tokeniza un activo en ocho pasos, cómo se vende y qué significa para realto, con glosario, anexos y fuentes. Es la base de formación de quien se suma al equipo y respaldo para socios y asesores. Su fuente es `src/informe.body.html`, y `informe-tokenizacion-realto.html` es la versión lista para imprimir.
 
-**Para cualquiera: `tokenizacion-en-breve-realto.pdf`** («Cómo se tokeniza un activo», 4 páginas): el proceso de punta a punta, desde que llega el dueño del activo hasta que las fichas se venden y se revenden, sin tecnicismos. Fuente: `src/breve.body.html`. Todo su contenido sale de la guía (capítulos 13 a 22); si cambia la guía, se revisa también el breve.
+**Para cualquiera: `tokenizacion-en-breve-realto.pdf`** («Cómo se tokeniza un activo», 4 páginas): el proceso de punta a punta, desde que llega el dueño del activo hasta que las fichas se venden y se revenden, sin tecnicismos. Fuente: `src/breve.body.html`. Todo su contenido sale del informe (capítulos 13 a 22); si cambia el informe, se revisa también el breve.
 
-El informe, el road map y la estrategia de venta anteriores se borraron el 03/12/2026: su contenido vive en la guía (y en el historial de git).
+El informe, el road map y la estrategia de venta anteriores se borraron el 03/12/2026: su contenido vive en el informe (y en el historial de git).
 
 ## Reglas
 
@@ -42,7 +42,7 @@ Ver la sección "Pendiente" de la última auditoría en `VERIFICACION.md`.
 
 ## Notas de armado
 
-- La guía junta sus fuentes en el anexo G (modo `end` en `build.py`), agrupadas por capítulo.
+- El informe junta sus fuentes en el anexo G (modo `end` en `build.py`), agrupadas por capítulo.
 - **Páginas casi vacías:** después de exportar y paginar, `python3 src/viudas.py` marca en `src/tight.json` las secciones cuya última página queda con pocas líneas; `build.py` las aprieta (tres niveles). Repetir build → exportar → paginar → viudas hasta que no haya cambios.
-- **La guía va en edición papel** (`src/paper.css`, se activa con el tema `paper` en `build.py`): fondo blanco, texto en Source Serif 4 y títulos en Source Sans 3, títulos en azul tinta, ámbar como acento, figuras numeradas por capítulo (Figura 7.2) y tablas con filetes. Los documentos de archivo siguen en navy.
+- **El informe y el breve van en edición papel** (`src/paper.css`, se activa con el tema `paper` en `build.py`): fondo blanco, texto en Source Serif 4 y títulos en Source Sans 3, títulos en azul tinta, ámbar como acento, figuras numeradas por capítulo (Figura 7.2) y tablas con filetes. Los documentos de archivo siguen en navy.
 - Para que el fondo navy cubra la página entera en el PDF, la impresión usa `color-scheme: light` (Chrome no pinta el fondo de `@page` en modo oscuro).
