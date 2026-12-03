@@ -21,9 +21,9 @@
   const wf=document.getElementById('waffle');if(wf)for(let i=0;i<100;i++){const c=document.createElement('i');if(i<80)c.className='o';wf.appendChild(c)}
 
   /* ---------- Gantt ---------- */
-  const phases=['1 · Activo','2 · Estructura legal','3 · Regulación','4 · Proveedor','5 · Emisión','6 · Colocación','7 · Vida del activo'];
-  const priv=[[0,1.5],[0.5,2.5],[1,2],[1,2.5],[2.5,3],[3,5],[5,12]];
-  const pub =[[0,1.5],[1,4],[2,10],[2,4],[10,10.5],[10.5,11.5],[11.5,12]];
+  const phases=['1 · Origen','2 · Activo','3 · Estructura legal','4 · Regulación','5 · Proveedor','6 · Emisión','7 · Colocación','8 · Vida del activo'];
+  const priv=[[0,0.5],[0.5,1.5],[0.5,2.5],[1,2],[1,2.5],[2.5,3],[3,5],[5,12]];
+  const pub =[[0,0.5],[0.5,1.5],[1,4],[2,10],[2,4],[10,10.5],[10.5,11.5],[11.5,12]];
   (function(){
     const svg=document.getElementById('gantt');if(!svg)return;const W=760,L=150,R=16,T=26,rowH=38,H=T+phases.length*rowH+8;
     svg.setAttribute('viewBox',`0 0 ${W} ${H}`);const x=m=>L+(W-L-R)*m/12;
