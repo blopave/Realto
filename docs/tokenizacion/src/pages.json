@@ -1,5 +1,5 @@
 {
- "guia-tokenizacion-realto.html": {
+ "informe-tokenizacion-realto.html": {
   "como-leer": 6,
   "resumen": 7,
   "que-es": 9,
@@ -47,5 +47,11 @@
   "anexo": 121,
   "p12": 123,
   "fuentes": 124
+ },
+ "tokenizacion-en-breve-realto.html": {
+  "idea": 1,
+  "recorrido": 1,
+  "pasos": 2,
+  "actores": 4
  }
 }

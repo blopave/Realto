@@ -501,3 +501,11 @@ Primera revisión del informe original, con tres agentes de verificación. Las c
 ## Actualización 14 — 03/12/2026
 
 **Qué se hizo:** a pedido del dueño se borraron el informe, el road map y la estrategia de venta (PDF, HTML y fuentes `.body.html`). Su contenido ya estaba auditado dentro de la guía única (actualización 13); las entradas anteriores de este registro quedan como historia. La guía pasó a la edición papel (fondo blanco, Source Serif 4 + Source Sans 3) sin cambios de contenido, salvo dos recuadros reubicados (capítulos 14 y 34).
+
+## Actualización 15 — 03/12/2026
+
+**Qué se hizo:** documento nuevo `tokenizacion-en-breve-realto.pdf` (4 págs.), a pedido del dueño: el proceso explicado para cualquiera. No trae datos nuevos: cada afirmación sale de capítulos ya auditados de la guía (13 a 22 y 10). Las únicas cifras son los plazos de los dos casos con la CNV (unos 9 y 14 meses, capítulo 13 y anexo C) y el orden de magnitud del costo con oferta pública (cientos de miles de dólares, capítulo 24, marcado como lectura de los dos casos). En la guía: anexo de fuentes en tres columnas (133 págs.).
+
+## Actualización 16 — 03/12/2026
+
+**Qué se hizo:** a pedido del dueño, la guía se renombró como informe: `informe-tokenizacion-realto.pdf` (fuente `src/informe.body.html`). Sin cambios de contenido. Las menciones a `guia-tokenizacion-realto` en las entradas anteriores se refieren a este mismo documento.

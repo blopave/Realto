@@ -1,6 +1,8 @@
 # Documentos de tokenización
 
-**El único documento es `guia-tokenizacion-realto.pdf`** («Tokenización, de punta a punta»): el mundo, Argentina, cómo se tokeniza un activo en ocho pasos, cómo se vende y qué significa para realto, con glosario, anexos y fuentes. Es la base de formación de quien se suma al equipo y respaldo para socios y asesores. Su fuente es `src/guia.body.html`, y `guia-tokenizacion-realto.html` es la versión lista para imprimir.
+**El documento principal es el informe `informe-tokenizacion-realto.pdf`** («Tokenización, de punta a punta»): el mundo, Argentina, cómo se tokeniza un activo en ocho pasos, cómo se vende y qué significa para realto, con glosario, anexos y fuentes. Es la base de formación de quien se suma al equipo y respaldo para socios y asesores. Su fuente es `src/informe.body.html`, y `informe-tokenizacion-realto.html` es la versión lista para imprimir.
+
+**Para cualquiera: `tokenizacion-en-breve-realto.pdf`** («Cómo se tokeniza un activo», 4 páginas): el proceso de punta a punta, desde que llega el dueño del activo hasta que las fichas se venden y se revenden, sin tecnicismos. Fuente: `src/breve.body.html`. Todo su contenido sale de la guía (capítulos 13 a 22); si cambia la guía, se revisa también el breve.
 
 El informe, el road map y la estrategia de venta anteriores se borraron el 03/12/2026: su contenido vive en la guía (y en el historial de git).
 
@@ -15,7 +17,7 @@ El informe, el road map y la estrategia de venta anteriores se borraron el 03/12
 ## Cómo actualizar
 
 0. **Fecha de corte.** Si se actualizan datos, cambiar `CORTE` en `src/build.py`: es la única fecha visible de los documentos y se refleja en todo el documento.
-1. Editar el contenido en `src/guia.body.html`. Los estilos están en `src/base.css`, la edición papel en `src/paper.css`, los diagramas en `src/diagrams.css`, y los gráficos con datos en `src/charts.js`, cuyos datos están escritos en el propio archivo.
+1. Editar el contenido en `src/informe.body.html`. Los estilos están en `src/base.css`, la edición papel en `src/paper.css`, los diagramas en `src/diagrams.css`, y los gráficos con datos en `src/charts.js`, cuyos datos están escritos en el propio archivo.
 2. Generar los HTML desde la raíz del repo:
 
    ```

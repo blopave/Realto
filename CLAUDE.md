@@ -156,7 +156,7 @@ Palermo · Q4 2026" es un compromiso, no una afirmación regulatoria).
 │   └── og.png          # Open Graph 1200×630 rasterizado
 └── docs/
     └── tokenizacion/   # Guía de tokenización (ver §9)
-        ├── guia-tokenizacion-realto.pdf
+        ├── informe-tokenizacion-realto.pdf
         └── src/        # Fuente HTML + build.py que genera los documentos
 ```
 
@@ -180,7 +180,7 @@ Palermo · Q4 2026" es un compromiso, no una afirmación regulatoria).
 
 ## 9. Documentos vivos de tokenización
 
-`docs/tokenizacion/` guarda la **guía única** `guia-tokenizacion-realto.pdf` (03/12/2026, fuente `src/guia.body.html`): une el informe, el road map y la estrategia, con los mercados comparados y el régimen argentino por dentro. Es el documento de formación del equipo y el único documento de tokenización: el informe, el road map y la estrategia anteriores se borraron el 03/12/2026 (decisión del dueño).
+`docs/tokenizacion/` guarda el **informe** `informe-tokenizacion-realto.pdf` (antes «guía») (03/12/2026, fuente `src/informe.body.html`): une el informe, el road map y la estrategia, con los mercados comparados y el régimen argentino por dentro. Es el documento de formación del equipo. Al lado vive `tokenizacion-en-breve-realto.pdf` (fuente `src/breve.body.html`): el proceso en 4 páginas para cualquiera, derivado de la guía. El informe, el road map y la estrategia anteriores se borraron el 03/12/2026 (decisión del dueño).
 
 Reglas (decisión del dueño, sep 2026):
 

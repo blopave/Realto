@@ -3,7 +3,7 @@
 Uso, desde la raíz del repo:
     python3 docs/tokenizacion/src/build.py
 
-Escribe docs/tokenizacion/guia-tokenizacion-realto.html. El PDF se exporta desde
+Escribe docs/tokenizacion/informe-tokenizacion-realto.html. El PDF se exporta desde
 ese HTML (ver docs/tokenizacion/README.md).
 """
 import re,html,os,json
@@ -191,7 +191,7 @@ def fuentes_html():
         out.append(f'<div class="src-group"><p class="src-k"><span>{html.escape(num)}</span>{html.escape(title)}</p><ol>{lis}</ol></div>')
     out.append('      </div>\n    </section>\n')
     return '\n'.join(out)
-def build(body_path,title,footer,out,mode='chapter',letra='K',theme='dark'):
+def build(body_path,title,footer,out,mode='chapter',letra='K',theme='dark',header='Tokenización, de punta a punta',kind='Guía de formación',bodycls=''):
     global FUENTES_LETRA
     FUENTES.clear(); FUENTES_LETRA=letra
     b=R(body_path)
@@ -224,17 +224,18 @@ def build(body_path,title,footer,out,mode='chapter',letra='K',theme='dark'):
         tight=json.load(open(tj)) if os.path.exists(tj) else {}
         b=re.sub(r'<section class="ch" id="([^"]+)">',lambda m:f'<section class="ch{" tight" if tight.get(m.group(1),0)>=1 else ""}{" tight2" if tight.get(m.group(1),0)>=2 else ""}{" tight3" if tight.get(m.group(1),0)>=3 else ""}" id="{m.group(1)}">',b)
         # edición en papel: fondo blanco; los grises de los gráficos pasan a tinta
-        extra_css=paper
+        extra_css=paper.replace('{{DOC_HEADER}}',header).replace('{{DOC_KIND}}',kind)
         for a,b2 in (('rgba(236,228,208,.08)','rgba(20,33,58,.08)'),('rgba(236,228,208,.18)','rgba(20,33,58,.25)'),
                      ('rgba(164,180,202,.45)','rgba(106,114,128,.35)'),('rgba(164,180,202,.55)','rgba(106,114,128,.45)'),
                      ('rgba(229,178,74,.14)','rgba(198,138,30,.16)'),('rgba(229,178,74,.18)','rgba(198,138,30,.2)')):
             j=j.replace(a,b2)
     head='<!doctype html>\n<html lang="es">\n' if theme=='paper' else ''
-    page=head+f'<meta charset="utf-8">\n<title>{title}</title>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Source+Sans+3:wght@300;400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">\n<style>\n{fonts}\n{c}\n{EXTRA}\n{diagrams}\n{extra_css}\n</style>\n{b}\n<script>{j}</script>\n'
+    page=head+f'<meta charset="utf-8">\n<title>{title}</title>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Source+Sans+3:wght@300;400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">\n<style>\n{fonts}\n{c}\n{EXTRA}\n{diagrams}\n{extra_css}\n</style>\n<body class="{bodycls}">\n{b}\n<script>{j}</script>\n'
     open(out,'w',encoding='utf-8').write(page)
     print(out, len(page), page.count('<a '))
 DOCS=[
-    ('guia.body.html','Tokenización, de punta a punta','realto · Guía de tokenización','guia-tokenizacion-realto.html','end','G','paper'),
+    ('informe.body.html','Tokenización, de punta a punta','realto · Guía de tokenización','informe-tokenizacion-realto.html','end','G','paper'),
+    ('breve.body.html','Cómo se tokeniza un activo','realto · En breve','tokenizacion-en-breve-realto.html','end','G','paper','Cómo se tokeniza un activo','En breve','brief'),
 ]
 if __name__=='__main__':
     for body,title,footer,out,*m in DOCS:

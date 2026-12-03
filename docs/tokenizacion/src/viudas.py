@@ -3,8 +3,8 @@ en tight.json para que build.py las apriete (nivel 1 y después 2).
 Uso: python3 viudas.py  (con el PDF recién exportado y pages.json al día)."""
 import json,os,pypdf
 SRC=os.path.dirname(os.path.abspath(__file__))
-pdf=os.path.join(os.path.dirname(SRC),'guia-tokenizacion-realto.pdf')
-pages=json.load(open(os.path.join(SRC,'pages.json')))['guia-tokenizacion-realto.html']
+pdf=os.path.join(os.path.dirname(SRC),'informe-tokenizacion-realto.pdf')
+pages=json.load(open(os.path.join(SRC,'pages.json')))['informe-tokenizacion-realto.html']
 tj=os.path.join(SRC,'tight.json'); tight=json.load(open(tj)) if os.path.exists(tj) else {}
 r=pypdf.PdfReader(pdf); starts=sorted((v,k) for k,v in pages.items())
 HDR='realto · Tokenización, de punta a punta Guía de formación · Diciembre 2026'
