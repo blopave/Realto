@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- realto: "r" crema + "t" ámbar (real + to), contornos de Chillax 600 -->
   <rect width="64" height="64" rx="12" fill="#0E1620"/>
-  <text
-    x="22" y="46"
-    text-anchor="middle"
-    font-family="Zodiak, 'Times New Roman', serif"
-    font-weight="700" font-style="italic"
-    font-size="44" fill="#ECE4D0"
-  >l</text>
-  <circle cx="42" cy="20" r="7" fill="#E5B24A"/>
+  <g transform="translate(2.30 51.49) scale(0.06423 -0.06423)">
+    <path fill="#ECE4D0" d="M202 0H60V284Q60 384 116.5 446.0Q173 508 279 508Q332 508 371 491V353Q335 374 292 374Q250 374 226.0 348.5Q202 323 202 279Z"/>
+    <path fill="#E5B24A" transform="translate(447.0 0)" d="M315 -14Q211 -14 156.0 43.0Q101 100 101 196V375H10V495H101V621H243V495H418V375H243V200Q243 159 266.0 136.0Q289 113 328 113Q380 113 418 137V10Q380 -14 315 -14Z"/>
+  </g>
 </svg>

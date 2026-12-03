@@ -1,5 +1,5 @@
 /* ==========================================================================
-   LUCID · Componentes
+   REALTO · Componentes
    Wordmark, botones, chips, hero, composición, asset card, world tile,
    asistente humano. Todos los valores vienen de tokens.css.
    ========================================================================== */
@@ -28,64 +28,27 @@ body::before {
   body::before { display: none; }
 }
 
-/* ---------- Wordmark ---------------------------------------------------
-   "lucid" en minúscula. EL GESTO DE IDENTIDAD ES EL PUNTO DE LA "i" — el
-   único elemento de color del wordmark. Técnica:
-     "luc" + <span.wm-i>ı</span> (i sin punto, U+0131)
-           + <span.wm-dot></span> (círculo posicionado absoluto sobre la ı)
-           + "d"
-   El punto usa --wm-dot-color, que defaultea a --brand. En el dashboard, el
-   contenedor puede tintear --wm-dot-color con el color del mundo activo.
-   ---------------------------------------------------------------------- */
-.wordmark,
-.site-header__wordmark,
-.site-footer__wordmark {
-  --wm-dot-color: var(--brand);
-  --wm-dot-size: 0.16em;    /* ajuste óptico global — se sobreescribe por tamaño */
-  --wm-dot-offset-x: 0em;   /* corrimiento horizontal fino para centrar sobre la ı */
-  --wm-dot-offset-y: 0em;   /* corrimiento vertical: acerca/aleja de la ı */
-}
+/* Sin itálicas en todo el sitio: el énfasis lo da el color, no la inclinación. */
+*, *::before, *::after { font-style: normal !important; }
 
+/* ---------- Wordmark ---------------------------------------------------
+   "realto" en minúscula, en Chillax 600: "real" crema + "to" ámbar
+   (real + to·dos). El "to" es el único elemento de color del wordmark.
+     "real" + <span.wm-to>to</span>
+   ---------------------------------------------------------------------- */
 .wordmark {
   display: inline-flex;
   align-items: baseline;
   font-family: var(--font-display);
   font-size: 1.35rem;
   line-height: 1;
-  font-weight: 700;
-  font-style: italic;
+  font-weight: 600;
   letter-spacing: -0.03em;
   color: var(--text-primary);
   user-select: none;
-  /* Afinación óptica del punto en topbar (1.35rem) */
-  --wm-dot-size: 0.19em;
-  --wm-dot-offset-x: 0.01em;
-  --wm-dot-offset-y: 0em;
 }
 
-/* La ı (dotless i, U+0131): mismo peso y estilo, sin punto tipográfico. */
-.wm-i {
-  display: inline-block;
-  font-style: italic;
-  font-weight: inherit;
-  position: relative;
-}
-
-/* Punto propio — el "haz" de lucid. Posicionado absoluto sobre la ı.
-   El bottom lo empuja arriba de la línea de x-height, alineado con donde
-   iría el punto natural en Zodiak itálica. */
-.wm-dot {
-  position: absolute;
-  left: 50%;
-  bottom: 0.92em;
-  width: var(--wm-dot-size);
-  height: var(--wm-dot-size);
-  border-radius: 50%;
-  background: var(--wm-dot-color, var(--brand));
-  transform: translate(calc(-50% + var(--wm-dot-offset-x)), var(--wm-dot-offset-y));
-  transition: background var(--transition-base);
-  pointer-events: none;
-}
+.wm-to { color: var(--brand); }
 
 
 /* ---------- Nav topbar ------------------------------------------------- */
@@ -531,8 +494,8 @@ body::before {
 }
 
 /* Respaldo "a la vista": tira teñida y recesada, para que se lea como el
-   artefacto de confianza que es (no como un label más). El punto ámbar —el
-   "haz" de lucid— hace de sello: este activo tiene su estructura legal a la
+   artefacto de confianza que es (no como un label más). El punto ámbar
+   hace de sello: este activo tiene su estructura legal a la
    vista. No afirma verificación externa; marca que el respaldo está presente. */
 .asset__backing {
   position: relative;

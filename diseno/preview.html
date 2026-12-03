@@ -4,12 +4,12 @@
 <meta charset="UTF-8" />
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>lucid — Preview mobile + desktop</title>
+<title>realto — Preview mobile + desktop</title>
 <meta name="robots" content="noindex, nofollow" />
 <style>
   :root {
     --bg:#0A1018; --panel:#131C2A; --ink:#ECE4D0; --soft:#899AAF; --hair:#1F2C42;
-    --acc:#E5B24A;           /* ámbar lucid */
+    --acc:#E5B24A;           /* ámbar realto */
     --mono:ui-monospace,'SF Mono',Menlo,monospace;
   }
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -74,12 +74,11 @@
 </head>
 <body>
   <div class="bar">
-    <span class="title"><b>lucid</b><span> · mobile + desktop</span></span>
+    <span class="title"><b>realto</b><span> · mobile + desktop</span></span>
     <!-- Un solo selector de versiones, numeradas por orden de llegada (estándar de trabajo).
          Al borrar una versión se borra entera y se renumeran las que quedan. -->
     <select id="ver" class="ver" title="Versión de la landing (en los dos marcos)">
-      <option value="../index.html">1 · Original</option>
-      <option value="v2-realto.html">2 · realto</option>
+      <option value="../index.html">1 · realto</option>
     </select>
     <span class="div div--modos"></span>
     <span class="modos">
@@ -124,7 +123,7 @@
     const presenta = location.pathname.replace(/\/$/, '') === '/presentacion' || qs.has('p');
     if (presenta) {
       document.body.dataset.presenta = '';
-      document.title = 'lucid — Propuestas de landing';
+      document.title = 'realto — Propuestas de landing';
     }
     const local = ['127.0.0.1', 'localhost'].includes(location.hostname);
     const angosta = () => presenta && matchMedia('(max-width: 820px)').matches;

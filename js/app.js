@@ -1,5 +1,5 @@
 /* ==========================================================================
-   LUCID · Render del dashboard desde data/portfolio.json
+   REALTO · Render del dashboard desde data/portfolio.json
    Vanilla JS, sin build. La UI se hidrata de los datos, nunca hardcodeada.
 
    Fixture activo: DATA_URL apunta al portfolio con activos. Para probar el

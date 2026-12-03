@@ -1,4 +1,4 @@
-# lucid — Canon del proyecto
+# realto — Canon del proyecto
 
 Este documento es el canon permanente del repo. Toda sesión (Claude o humana) lo
 lee al empezar y lo respeta. Ningún cambio de identidad, tipografía, voz o
@@ -11,48 +11,37 @@ actualiza acá primero y después se toca el código.
 
 ## 1. Marca
 
-- El wordmark es **"lucid"**, siempre en minúscula. Nunca "Lucid", nunca "LUCID".
-- **EL GESTO DE IDENTIDAD ES EL PUNTO DE LA "i".** Es "la luz": el ÚNICO
+**Decisión del dueño (03/12/2026): el proyecto se llama realto** (antes lucid,
+que quedó borrado del repo; LUCID estaba tomada en INPI cl. 36). Ojo: REALTO
+tiene marca de un tercero en INPI cl. 36 (acta 4637701); pendiente de revisar.
+
+- El wordmark es **"realto"**, siempre en minúscula. Nunca "Realto", nunca "REALTO".
+- **EL GESTO DE IDENTIDAD ES "to" EN ÁMBAR** (real + to·dos, por "Lo real,
+  para todos"): "real" en crema, "to" en ámbar `var(--brand)`. Es el ÚNICO
   elemento de color del wordmark.
-- Color por defecto del punto: ámbar `var(--brand)`.
-- En el dashboard, el punto se tiñe con el color del mundo activo (custom
-  property `--wm-dot-color` sobre el contenedor del wordmark).
-- **PROHIBIDO** colorear cualquier otra letra. La versión con "u" ámbar quedó
-  eliminada del proyecto y no debe volver bajo ninguna forma.
+- Chillax 600, `letter-spacing: -0.03em`, sin itálica.
 
 ### Técnica del wordmark
-El contenedor del wordmark lleva `aria-label="lucid"`. Adentro:
-- Texto plano `"luc"`
-- `<span class="wm-i" aria-hidden="true">ı</span>` (i sin punto, U+0131)
-- `<span class="wm-dot" aria-hidden="true"></span>` (círculo posicionado absoluto
-  sobre la ı, background `var(--wm-dot-color, var(--brand))`, `border-radius:50%`)
-- Texto plano `"d"`
-
-Si Zodiak no incluye glifo para ı en algún tamaño, se usa "i" normal y se tapa
-su punto tipográfico con un pseudo-elemento del color de fondo antes de dibujar
-el `.wm-dot` propio. El resultado óptico siempre es: cuerpo crema, punto en color.
-
-Ajustar tamaño y posición del punto en cada tamaño de uso (header 1.35rem,
-footer, topbar, hero, favicon) por afinación óptica.
+El contenedor lleva `aria-label="realto"`. Adentro:
+`<span aria-hidden="true">real<span class="wm-to">to</span></span>`.
+En el hero de la landing el wordmark es un `<text>` SVG; el "to" es el tspan
+`.hero-mesh__text-to`. El favicon (`img/favicon.svg`) es "r" crema + "t"
+ámbar en contornos de Chillax.
 
 ---
 
 ## 2. Tipografía
 
-Las **mismas TRES familias** en TODAS las páginas del proyecto (landing y
-dashboard):
+**Dos familias** en TODAS las páginas (landing, dashboard y documentos):
 
-- **Zodiak** (Fontshare) — display serif con itálicas modernistas. Es la
-  tipografía del wordmark, de los titulares, del manifiesto y de la tagline.
-  Pesos: 400, 401 (italic), 700, 701 (bold italic).
-- **Switzer** (Fontshare) — neo-grotesque para cuerpo, botones, párrafos.
-  Pesos: 400, 500, 600, 700.
+- **Chillax** (Fontshare) — redondeada, moderna y joven. Wordmark (600),
+  titulares y cuerpo. Pesos: 400, 500, 600, 700. **Sin itálicas**: el
+  énfasis lo da el color (regla global en `components.css`).
 - **JetBrains Mono** (Google) — cifras tabulares (`tabular-nums`), etiquetas
   técnicas, chips, IDs de asset. Pesos: 400, 500.
 
-**Prohibidas en este proyecto:** Unbounded, Geist, Geist Mono, Inter, cualquier
-serif genérica del sistema. Si aparece una referencia a estas, hay que
-eliminarla; es residuo de iteraciones anteriores.
+**Prohibidas en este proyecto:** Zodiak y Switzer (las de lucid), Unbounded,
+Geist, Geist Mono, Inter, cualquier serif genérica del sistema.
 
 Los tokens (`css/tokens.css`) son la fuente de verdad — nunca se define una
 `font-family` a mano fuera de ese archivo.
@@ -61,7 +50,7 @@ Los tokens (`css/tokens.css`) son la fuente de verdad — nunca se define una
 
 ## 2b. Alcance de producto
 
-**Decisión del dueño (24/11/2026): por ahora lucid tokeniza sólo
+**Decisión del dueño (24/11/2026): por ahora realto tokeniza sólo
 Propiedades (real estate) y Franquicias.** Bonos y Acciones salieron de la
 landing y del dashboard (`data/*.json`); sus tokens de color quedan en
 `tokens.css` por si vuelven. Se suman opciones más adelante.
@@ -141,28 +130,29 @@ Palermo · Q4 2026" es un compromiso, no una afirmación regulatoria).
 │   ├── layout.css      # Estructura del dashboard
 │   └── landing.css     # Todo lo de landing
 ├── js/
-│   ├── landing.js      # Mesh, parallax, reveals, captura email
+│   ├── landing.js      # Wordmark del hero, parallax, reveals, captura email
+│   ├── efecto.js       # Entrada "Se completa entre todos" del wordmark
+│   ├── fondo.js        # Fondo del hero: degradé, luz ámbar tras "to", grano
 │   └── app.js          # Render del dashboard desde portfolio.json
 ├── data/
 │   └── portfolio.json  # Datos mock del usuario/portfolio
 ├── img/
-│   ├── favicon.svg     # Gesto mínimo: navy + punto ámbar
+│   ├── favicon.svg     # "r" crema + "t" ámbar sobre navy
 │   ├── og.svg          # Open Graph — fuente vectorial
 │   └── og.png          # Open Graph 1200×630 rasterizado
 └── docs/
     └── tokenizacion/   # Informe + road map de tokenización (ver §9)
-        ├── informe-tokenizacion-lucid.pdf
+        ├── informe-tokenizacion-realto.pdf
         ├── roadmap-tokenizacion-inmuebles.pdf
         └── src/        # Fuente HTML + build.py que genera los documentos
 ```
 
 ## 8. Pendientes conocidos
 
-- `img/og.png` fue rasterizado por Playwright a partir de `img/og-render.html`
-  (helper eliminado tras generar el PNG). Si se cambia el diseño de `og.svg`
-  hay que regenerar el PNG: por ahora no tenemos ImageMagick / rsvg-convert
-  en el entorno, así que el flujo es abrir el SVG en Chrome + screenshot a
-  1200×630, o restaurar el helper HTML temporalmente.
+- `img/og.png` se rasteriza con Playwright: servir el repo, abrir `img/og.svg`
+  a 1200×630 y sacar screenshot. En este Mac (macOS 12) anda Playwright de
+  Node 1.48 (`npm i playwright@1.48.2`); el de Python nuevo no arranca. Los
+  PDF de `docs/tokenizacion/` se exportan igual.
 
 - **`--text-muted` — RESUELTO (jul 2026).** Con aprobación del dueño se subió
   de `#6D7D93` a `#899AAF` para pasar WCAG AA (≥4.5) en cuerpo chico sobre las
@@ -176,14 +166,14 @@ Palermo · Q4 2026" es un compromiso, no una afirmación regulatoria).
 
 `docs/tokenizacion/` guarda dos documentos que acompañan al producto:
 
-- **Informe completo** (`informe-tokenizacion-lucid.pdf`): panorama de la
+- **Informe completo** (`informe-tokenizacion-realto.pdf`): panorama de la
   tokenización en el mundo y en Argentina, con casos reales verificados.
 - **Road map** (`roadmap-tokenizacion-inmuebles.pdf`): cómo tokenizar un
   inmueble en Argentina, fase por fase, con ejemplos reales.
 
 Reglas (decisión del dueño, sep 2026):
 
-- **Se actualizan mientras se trabaja sobre lucid.** Si una sesión trae data
+- **Se actualizan mientras se trabaja sobre realto.** Si una sesión trae data
   nueva sobre tokenización, regulación, proveedores o casos, se incorpora a
   estos documentos y se regeneran los PDF.
 - **Todo dato se verifica antes de entrar**, con fuente primaria o dos medios
@@ -192,53 +182,32 @@ Reglas (decisión del dueño, sep 2026):
   calificación A–D, veredicto) se registra en
   `docs/tokenizacion/VERIFICACION.md`, y ante cualquier cambio de contenido se
   audita el texto final, no las notas previas.
-- **Llevan la identidad de lucid** (§1–3) y la voz del canon (§4). El PDF no
+- **Llevan la identidad de realto** (§1–3) y la voz del canon (§4). El PDF no
   tiene elementos clickeables: las fuentes van como notas numeradas.
 - El cómo (editar, generar, exportar a PDF) está en
   `docs/tokenizacion/README.md`.
 
 ---
 
-## 10. Exploración de diseño (preview de versiones)
+## 10. Preview (mobile + desktop)
 
-Desde nov 2026 las propuestas de landing se comparan en **`diseno/preview.html`**
-(abrir con `./ver.sh`; `./recargar.sh` recarga la misma pestaña de Chrome).
-Un desplegable de versiones numeradas, mobile 390×844 y desktop 1440×900 lado a
-lado, autorecarga en local y modo presentación con `?p`. Lo sirve
+**`diseno/preview.html`** (abrir con `./ver.sh`; `./recargar.sh` recarga la
+misma pestaña de Chrome) muestra el sitio en mobile 390×844 y desktop
+1440×900 lado a lado, con autorecarga y modo presentación con `?p`. Lo sirve
 `diseno/_tools/servir.py` (puerto 4176, sin caché).
 
-- Cada versión es `diseno/vN-nombre.html` + su `.css` (y `.js` si hace falta),
-  enlaza `../css/tokens.css` y usa **sólo el copy de `index.html`**: la
-  exploración es de diseño, no de contenido.
-- Al borrar una versión se borra entera y se renumeran las que quedan.
-- Las versiones salen de la investigación sobre blockchain y tokenización en
-  el mundo (`docs/tokenizacion/`), no de otros proyectos: de Bale Aloe o Gonz
-  se toma sólo la forma de trabajar (preview, versiones, mobile + desktop).
+- **Piso vigente (03/12/2026): una sola versión, realto** (`../index.html`).
+  Lo que era la v2 pasó a ser el sitio: Chillax, entrada "Se completa entre
+  todos" (`js/efecto.js`), fondo con luz ámbar detrás de "to" y grano
+  (`js/fondo.js`), abajo sólo "deslizá ↓". Sin sello Compromiso, sin
+  "Manifiesto · 2026", sin "Muy pronto" ni forms por mundo.
+- Borrado el 03/12/2026: la Original (lucid, Zodiak + Switzer, punto de la
+  "i") y los selectores de exploración (`_tipo`, `_efecto`, `_fondo`).
+- Si se exploran versiones nuevas: `diseno/vN-nombre.html` + su `.css`/`.js`,
+  enlazan `../css/tokens.css`, usan **sólo el copy de `index.html`** y la 1
+  es siempre el sitio actual. Al borrar una versión se borra entera y se
+  renumeran las que quedan.
 - **Comunicar la tokenización sin tecnicismos de blockchain** (decisión del
   dueño, 24/11/2026): ni en palabras ni en imágenes (bloques, cadenas, nodos,
   redes, píxeles, "gemelo digital"). Ideas cotidianas: un edificio, un local,
   partes iguales, muchos dueños, tu parte, la renta que llega.
-- **Nuevo piso (25/11/2026), sólo dos versiones y sin selectores de
-  exploración** (el dueño sacó los de tipografía, efecto y fondo):
-  1. Original (`../index.html`): el canon, intacto (lucid, Zodiak + Switzer,
-     ensamble en grilla).
-  2. realto (`v2-realto`): "real" crema + "to" ámbar (real + to·dos), en
-     **Chillax** (600 wordmark; ya fijada en su css/js/html). Entrada "Se
-     completa entre todos" (contorno que se llena por partes en orden
-     salteado; la parte de marca cierra) — `diseno/_efecto/efecto.js`, por
-     defecto. Fondo: degradé + luz ámbar que se enciende detrás de "to" al
-     completarse + grano finísimo — `diseno/_fondo/fondo.js`, por defecto.
-     Abajo sólo "deslizá ↓" (la frase NO va en el home: es la sección
-     siguiente). Sin sello Compromiso, sin "Manifiesto · 2026", sin "Muy
-     pronto" ni forms por mundo. Nombre no decidido; REALTO tiene marca en
-     INPI cl. 36 (acta 4637701).
-- `diseno/_tipo/tipo.js` (Chillax para páginas de `diseno/`) y los otros
-  efectos/fondos siguen en sus archivos por si se retoman, pero no hay
-  desplegables. Al decidir, la tipografía pasa a `tokens.css` y §2.
-- Borradas: Pliego, Libro de registro y Título con cupones (estética de otros
-  proyectos); La cadena y La red (tecnicismo de blockchain); Tu parte, Entre
-  muchos y La renta; realo y la página de prueba de nombres (25/11/2026, por
-  decisión del dueño).
-- Hay tokens declarados localmente en cada versión con `/* TOKEN NUEVO */`
-  (tintas navy sobre papel, sombra de papel, grano). Si una versión se elige,
-  se consolidan en `tokens.css`.

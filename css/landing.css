@@ -1,7 +1,7 @@
 /* ==========================================================================
-   LUCID · Landing (público, pre-login)
+   REALTO · Landing (público, pre-login)
    Dark-first "Mercado nocturno". Hero pulze-inspired: aurora sutil,
-   wordmark Zodiak Bold Italic, pill nav flotante con glassmorphism gradual.
+   wordmark Chillax 600, pill nav flotante con glassmorphism gradual.
    ========================================================================== */
 
 /* ==========================================================================
@@ -66,8 +66,7 @@
 
 .site-header__wordmark {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-style: italic;
+  font-weight: 600;
   font-size: 1.35rem;
   line-height: 1;
   letter-spacing: -0.03em;
@@ -75,10 +74,6 @@
   display: inline-flex;
   align-items: baseline;
   transition: color var(--transition-fast);
-  /* Afinación óptica del punto para Zodiak Bold Italic a 1.35rem */
-  --wm-dot-size: 0.19em;
-  --wm-dot-offset-x: 0.01em;
-  --wm-dot-offset-y: 0em;
 }
 
 .site-header__nav {
@@ -125,7 +120,7 @@
    HERO — "Tokenized assembly"
    Wordmark centrado y limpio. Detrás, un mesh de ~cientos de cuadraditos
    que empiezan dispersos por la pantalla y migran a sus posiciones en
-   una grilla — enacts la asamblea fraccionada que hace Lucid.
+   una grilla — enacts la asamblea fraccionada que hace realto.
    ========================================================================== */
 
 .hero-brand {
@@ -146,7 +141,7 @@
 
 /* ---------- Mesh que compone el wordmark ----------------------------
    El SVG no cubre todo el hero: se dimensiona al tamaño del wordmark
-   y se centra. landing.js samplea los píxeles del texto "lucid" en
+   y se centra. landing.js samplea los píxeles del texto "realto" en
    Zodiak Bold Italic y coloca una celda por cada punto sampleado.
    Al ensamblarse, las celdas DIBUJAN la palabra.
 
@@ -192,8 +187,8 @@
   transition-delay: var(--delay, 0ms);
 }
 
-/* Variante brand: celdas que forman el punto de la "i" — el único gesto
-   de color del wordmark. */
+/* Variante brand: celdas que forman el "to" — el único gesto de color
+   del wordmark. */
 .hero-mesh__cell--brand {
   fill: var(--brand);
 }
@@ -214,14 +209,13 @@
 }
 
 /* ---------- Wordmark final: <text> SVG dentro del mismo SVG del mesh ---
-   Renderizamos "lucid" en Zodiak Bold Italic a la MISMA escala y posición
+   Renderizamos "realto" en Chillax 600 a la MISMA escala y posición
    que usó el canvas para samplear las celdas — así el resultado final es
    exactamente el mismo tamaño y coordenadas que la asamblea tokenizada.
    Cristaliza (opacity 0 → 1) cuando .hero-brand recibe .is-materialized. */
 .hero-mesh__text {
-  font-family: 'Zodiak', 'Times New Roman', serif;
-  font-weight: 700;
-  font-style: italic;
+  font-family: var(--font-display);
+  font-weight: 600;
   font-size: 500px;     /* Debe matchear la constante HERO_FONT en landing.js */
   fill: var(--text-primary);
   opacity: 0;
@@ -1333,17 +1327,12 @@
 
 .site-footer__wordmark {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-style: italic;
+  font-weight: 600;
   font-size: 1.25rem;
   color: var(--text-primary);
   letter-spacing: -0.03em;
   display: inline-flex;
   align-items: baseline;
-  /* Afinación óptica del punto para 1.25rem */
-  --wm-dot-size: 0.19em;
-  --wm-dot-offset-x: 0.01em;
-  --wm-dot-offset-y: 0em;
 }
 
 .site-footer__seals {
@@ -1413,3 +1402,39 @@
     max-width: 100%;
   }
 }
+
+
+/* ==========================================================================
+   realto — ajustes de Chillax y de la entrada "Se completa entre todos"
+   ========================================================================== */
+h1, h2, h3, .tagline, .manifesto__text, .faq-item__q-text { letter-spacing: -0.02em; }
+h2, h3 { font-weight: 600; }
+
+/* Wordmark del hero: la parte "to" en ámbar. */
+.hero-mesh__text-to { fill: var(--brand); }
+
+/* La bajada: sin el margen pensado para la itálica, más peso. */
+.tagline__word { margin-right: 0; }
+.tagline { font-weight: 700; }
+
+/* Ensamble afinado (nov 2026) — más corto, sin tiempo muerto y sin el
+   cruce turbio: el texto aparece ENCIMA en 260 ms y recién después se van
+   las partes, así nunca hay un estado intermedio grisáceo. */
+.hero-mesh__cell {
+  transition:
+    opacity 360ms ease-out,
+    transform 950ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+  transition-delay: var(--delay, 0ms) !important;
+}
+.hero-brand.is-assembled .hero-mesh__cell { opacity: 1; }
+/* al cristalizar, cada parte crece apenas y se funde con las vecinas:
+   la grilla se vuelve sólida en lugar de "apagarse" */
+.hero-brand.is-materialized .hero-mesh__cell {
+  opacity: 0;
+  transform: translate(0, 0) scale(1.45);
+  transition: transform 340ms cubic-bezier(0.16, 1, 0.3, 1), opacity 180ms linear 200ms !important;
+}
+.hero-mesh__text, .hero-mesh__text-dot { transition: opacity 260ms ease-out !important; }
+
+/* Lo que dibuja js/efecto.js se ve sin esperar a .is-materialized. */
+.hero-mesh .hero-fx { opacity: 1 !important; transition: none !important; }

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   LUCID · Landing
+   REALTO · Landing
    Sistema cinematográfico:
      1. Handoff del wordmark (scroll-linked scale/translate).
      2. Header pulz-style (invisible en scrollY=0, aparece al scrollear).
@@ -77,21 +77,18 @@ window.addEventListener('resize', onScroll, { passive: true });
 updateOnScroll();
 
 /* ---------- Hero mesh — el wordmark ES la asamblea ------------------
-   Renderizamos "lucid" en Zodiak Bold Italic dentro de un canvas
+   Renderizamos "realto" en Chillax 600 dentro de un canvas
    oculto y sampleamos sus píxeles. Por cada píxel que tiene texto,
    colocamos una celda SVG. Al ensamblarse, las celdas DIBUJAN la
    palabra desde adentro — la marca ES la asamblea tokenizada.
 
-   Únicas celdas ámbar: las que caen sobre el PUNTO de la "i" (índice 3
-   de "lucid"), o sea las que cumplen: x dentro del bounding de la "i"
-   Y y en el tercio superior del bloque de texto. Todo lo demás es crema.
-   Al cristalizar, el <text> final replica el mismo gesto: cuerpo crema,
-   punto de la i (tspan superpuesto) en ámbar.
+   Únicas celdas ámbar: las del "to" (real + to·dos). Todo lo demás es
+   crema. Al cristalizar, el <text> final replica el mismo gesto.
 --------------------------------------------------------------------- */
 
-const HERO_TEXT   = 'lucid';
-const I_LETTER_INDEX = 3;                  /* 0=l, 1=u, 2=c, 3=i, 4=d */
-const HERO_FONT   = window.__heroFont || 'italic 700 500px "Zodiak", "Times New Roman", serif';
+const HERO_TEXT   = 'realto';
+const I_LETTER_INDEX = 4;   /* desde la t: "to" va en ámbar */                  /* 0=l, 1=u, 2=c, 3=i, 4=d */
+const HERO_FONT   = window.__heroFont || '600 500px "Chillax", sans-serif';
 
 /* Densidad del mesh escalada por viewport: en pantallas chicas (<720px de
    ancho) el wordmark ocupa proporcionalmente el mismo espacio, pero renderizar
@@ -176,7 +173,7 @@ function initHeroMesh() {
     iCtx.fillStyle = '#fff';
     iCtx.textBaseline = 'alphabetic';
     const anchor = 40;
-    iCtx.fillText('i', anchor, textHeight * 0.78 + padding);
+    iCtx.fillText('.', anchor, textHeight * 0.78 + padding);
 
     const iData = iCtx.getImageData(0, 0, iCanvas.width, iCanvas.height).data;
     const rowHasInk = (y) => {
@@ -224,11 +221,9 @@ function initHeroMesh() {
   /* Marca como brand las celdas del wordmark completo que caen dentro del
      círculo del punto — así, en la fase de ensamblado, esas celdas ya
      salen ámbar y anclan visualmente donde va a cristalizar el <circle>. */
-  const dotR2 = dotR * dotR;
+  /* realto: las celdas de "to" salen ámbar. */
   for (const cell of cells) {
-    const dx = cell.x - dotCx;
-    const dy = cell.y - dotCy;
-    if (dx * dx + dy * dy <= dotR2) cell.isBrand = true;
+    if (cell.x >= iLetter.start - SAMPLE_STEP * 0.5) cell.isBrand = true;
   }
 
   /* 4. Construimos el SVG con viewBox del tamaño del canvas. Cada celda
@@ -241,18 +236,18 @@ function initHeroMesh() {
   const centerY = canvas.height / 2;
   const maxDist = Math.hypot(centerX, centerY);
 
+  /* Ensamble afinado (nov 2026): las partes no vienen de fuera de la
+     pantalla sino de cerca, abiertas hacia afuera del centro de la palabra,
+     y llegan en orden de lectura (izquierda → derecha), así la palabra se
+     "escribe" sola en ~1,3 s. */
+  const minX = Math.min(...cells.map(c => c.x)), maxX = Math.max(...cells.map(c => c.x));
   for (const cell of cells) {
-    const dist = Math.hypot(cell.x - centerX, cell.y - centerY) / maxDist;
-
-    /* Posición inicial random — cada celda viene desde afuera en cualquier
-       dirección, con radio proporcional al tamaño del canvas. */
-    const initAngle  = Math.random() * Math.PI * 2;
-    const initRadius = (0.6 + Math.random() * 0.8) * Math.max(canvas.width, canvas.height);
-    const initX = Math.cos(initAngle) * initRadius;
-    const initY = Math.sin(initAngle) * initRadius;
-
-    /* Delay basado en distancia al centro — pulso expansivo. */
-    const delay = Math.round(dist * 1200);
+    const ang = Math.atan2(cell.y - centerY, cell.x - centerX) + (Math.random() - 0.5) * 1.4;
+    const rad = (0.18 + Math.random() * 0.32) * canvas.height;
+    const initX = Math.cos(ang) * rad;
+    const initY = Math.sin(ang) * rad;
+    const order = (cell.x - minX) / Math.max(1, maxX - minX);
+    const delay = Math.round(order * 520 + Math.random() * 140);
 
     const rect = document.createElementNS(NS, 'rect');
     rect.setAttribute('class', 'hero-mesh__cell' + (cell.isBrand ? ' hero-mesh__cell--brand' : ''));
@@ -260,6 +255,7 @@ function initHeroMesh() {
     rect.setAttribute('y', (cell.y - CELL_SIZE / 2).toFixed(1));
     rect.setAttribute('width', CELL_SIZE);
     rect.setAttribute('height', CELL_SIZE);
+    rect.setAttribute('rx', (CELL_SIZE * 0.32).toFixed(1));
     rect.style.setProperty('--init-x', `${initX.toFixed(1)}px`);
     rect.style.setProperty('--init-y', `${initY.toFixed(1)}px`);
     rect.style.setProperty('--delay', `${delay}ms`);
@@ -281,7 +277,11 @@ function initHeroMesh() {
   textEl.setAttribute('class', 'hero-mesh__text');
   textEl.setAttribute('x', padding);
   textEl.setAttribute('y', textHeight * 0.78 + padding);
-  textEl.textContent = HERO_TEXT;
+  textEl.textContent = 'real';
+  const toEl = document.createElementNS(NS, 'tspan');
+  toEl.setAttribute('class', 'hero-mesh__text-to');
+  toEl.textContent = 'to';
+  textEl.appendChild(toEl);
   svg.appendChild(textEl);
 
   /* Punto ámbar sobre la i. Cubre por completo el dot natural crema del
@@ -291,21 +291,28 @@ function initHeroMesh() {
   dot.setAttribute('cx', dotCx.toFixed(1));
   dot.setAttribute('cy', dotCy.toFixed(1));
   dot.setAttribute('r', dotR.toFixed(1));
-  svg.appendChild(dot);
+  /* sin punto: el color de "to" es el gesto */
+
+  /* Opciones de efecto (diseno/_efecto/efecto.js): si se eligió otra
+     entrada distinta del ensamble, la dibuja ese archivo y terminamos acá. */
+  if (window.__efecto && window.__efecto !== 'ensamble' && window.heroEfecto) {
+    const peso = parseInt(HERO_FONT, 10) || 700;
+    if (window.heroEfecto(window.__efecto, { svg, heroEl, textEl, dot: null, w: canvas.width, h: canvas.height, brandX: iLetter.start, peso })) return;
+  }
 
   /* 5. Secuencia de dos fases:
-        Fase 1 (0-2200ms):     scatter → assemble (celdas dibujan "lucid").
+        Fase 1 (0-2200ms):     scatter → assemble (celdas dibujan "realto").
         Fase 2 (2200-2900ms):  cristalización — celdas fade out + wordmark fade in.
-                               Al final: la tipografía Zodiak original limpia. */
+                               Al final: la tipografía limpia. */
   requestAnimationFrame(() => {
     requestAnimationFrame(() => {
       heroEl.classList.add('is-assembled');
-      setTimeout(() => heroEl.classList.add('is-materialized'), 2200);
+      setTimeout(() => heroEl.classList.add('is-materialized'), 1350);
     });
   });
 }
 
-/* Esperamos a que Zodiak esté cargada antes de samplear el canvas —
+/* Esperamos a que Chillax esté cargada antes de samplear el canvas —
    si samplemos antes, cae en la fuente fallback y las métricas cambian. */
 if (document.fonts && document.fonts.load) {
   document.fonts.load(HERO_FONT).then(initHeroMesh, initHeroMesh);
@@ -344,11 +351,11 @@ if (!prefersReducedMotion && 'IntersectionObserver' in window) {
 
 // TODO producción: reemplazar el cuerpo por POST a /api/waitlist
 function submitEmail(vertical, email) {
-  const store = JSON.parse(localStorage.getItem('lucid:notify') || '{}');
+  const store = JSON.parse(localStorage.getItem('realto:notify') || '{}');
   const list = store[vertical] || (store[vertical] = []);
   const already = list.some((entry) => entry.email === email);
   if (!already) list.push({ email, at: new Date().toISOString() });
-  localStorage.setItem('lucid:notify', JSON.stringify(store));
+  localStorage.setItem('realto:notify', JSON.stringify(store));
 }
 
 document.querySelectorAll('.notify-form').forEach((form) => {

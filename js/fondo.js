@@ -13,8 +13,8 @@
     op = new URLSearchParams(location.search).get('fondo') ||
          (window.parent !== window && parent.document.getElementById('fondo') && parent.document.getElementById('fondo').value) || null;
   } catch (e) {}
-  /* elegida (25/11/2026): combinación 1 → "anclada" por defecto en diseno/ */
-  if (!op && /\/diseno\//.test(location.pathname)) op = 'anclada';
+  /* elegida (25/11/2026): combinación 1 → "anclada" por defecto */
+  if (!op) op = 'anclada';
   if (!op || op === 'actual') return;
   var atm = true, grano = op === 'textura' || op === 'anclada', ancla = op === 'anclada';
 

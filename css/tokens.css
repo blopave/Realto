@@ -1,5 +1,5 @@
 /* ==========================================================================
-   LUCID · Design tokens
+   REALTO · Design tokens
    Paleta "Mercado nocturno" — dark-first, navy petróleo con tinta crema.
    Escapa del "otro dark UI genérico" invirtiendo la temperatura:
    fondo frío, tinta cálida, acentos saturados vivos.
@@ -32,7 +32,7 @@
   --border-focus:  rgba(229, 178, 74, 0.55);   /* halo ámbar en focus */
 
   /* ============================================================
-     Marca — ámbar Lucid
+     Marca — ámbar realto
      Único en fintech AR. Cercano a oro / trigo / reserva.
      No es naranja pop; es un ámbar profundo con warmth.
      ============================================================ */
@@ -71,14 +71,13 @@
   --negative: #E77070;
 
   /* ============================================================
-     Tipografía — Zodiak (display serif) + Switzer (body sans)
-     Zodiak: serif de display con cortes modernistas. Italic
-     como gesto editorial principal (wordmark, tagline).
-     Switzer: neo-grotesque refinado tipo Söhne, cuerpo silencioso.
+     Tipografía — Chillax (display y cuerpo) + JetBrains Mono
+     Chillax: redondeada, moderna y joven. Sin itálicas: el énfasis
+     lo da el color. Wordmark en 600.
      JetBrains Mono se queda para cifras tabulares.
      ============================================================ */
-  --font-display: 'Zodiak', 'Times New Roman', serif;
-  --font-body:    'Switzer', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Chillax', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body:    'Chillax', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
 
   /* Escala tipográfica (rem, base 16px) */

@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0E1620">
-  <title>lucid — Lo real, para todos.</title>
+  <title>realto — Lo real, para todos.</title>
   <meta name="description" content="Plataforma argentina para invertir en activos reales: inmuebles y franquicias. Con respaldo a la vista y renta clara.">
 
-  <meta property="og:title" content="lucid — Lo real, para todos.">
+  <meta property="og:title" content="realto — Lo real, para todos.">
   <meta property="og:description" content="Plataforma argentina para invertir en activos reales: inmuebles y franquicias. Con respaldo a la vista y renta clara.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="img/og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="lucid — Lo real, para todos.">
+  <meta name="twitter:title" content="realto — Lo real, para todos.">
   <meta name="twitter:description" content="Plataforma argentina para invertir en activos reales: inmuebles y franquicias. Con respaldo a la vista y renta clara.">
   <meta name="twitter:image" content="img/og.png">
 
@@ -22,20 +22,22 @@
   <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@400,401,700,701&f[]=switzer@400,500,600,700&display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@400,500,600,700&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
 
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/landing.css">
+  <script src="js/efecto.js"></script>
+  <script src="js/fondo.js"></script>
 </head>
 <body>
 
   <!-- =========================================================== Pill nav flotante -->
   <header class="site-header" id="site-header">
     <div class="site-header__pill">
-      <a href="#top" class="site-header__wordmark" aria-label="lucid, ir al inicio">
-        <span aria-hidden="true">luc<span class="wm-i">ı<span class="wm-dot"></span></span>d</span>
+      <a href="#top" class="site-header__wordmark" aria-label="realto, ir al inicio">
+        <span aria-hidden="true">real<span class="wm-to">to</span></span>
       </a>
       <nav class="site-header__nav" aria-label="Navegación principal">
         <a href="#manifiesto" class="site-header__link">Qué es</a>
@@ -57,7 +59,7 @@
          es una parte; todas juntas forman el fondo sobre el que se
          planta el wordmark. El nombre queda limpio en el centro. -->
     <section class="hero-brand" aria-labelledby="hero-wordmark">
-      <h1 class="visually-hidden" id="hero-wordmark">lucid</h1>
+      <h1 class="visually-hidden" id="hero-wordmark">realto</h1>
       <div class="hero-mesh" aria-hidden="true">
         <svg class="hero-mesh__svg" xmlns="http://www.w3.org/2000/svg"></svg>
       </div>
@@ -71,7 +73,7 @@
          La frase se ve completa en una vista, con mezcla tipográfica
          dentro de la misma línea:  Lo (roman) · real, (bold italic ámbar)
          · para todos. (regular italic).  La palabra "real," queda como
-         ancla visual — que es exactamente el argumento de Lucid. -->
+         ancla visual — que es exactamente el argumento de realto. -->
     <section class="tagline-block" aria-labelledby="tagline-title" id="tagline">
       <div class="tagline-block__inner">
         <div class="tagline-block__aurora" aria-hidden="true"></div>
@@ -84,7 +86,6 @@
             <span class="tagline__word tagline__word--italic">para todos.</span>
           </span>
         </h2>
-        <span class="tagline__caption" aria-hidden="true">— Manifiesto · Lucid 2026</span>
       </div>
     </section>
 
@@ -94,20 +95,7 @@
         <p class="manifesto__text" id="manifesto-title">
           Una plataforma argentina para invertir en <em>activos reales tokenizados</em> — inmuebles y franquicias. Fraccionados y registrados digitalmente, con respaldo legal a la vista y renta clara en dólares.
         </p>
-        <p class="manifesto__signature">— El equipo de lucid, Buenos Aires, 2026.</p>
-      </div>
-    </section>
-
-    <!-- ========================================================= COMPROMISO
-         Dato ancla: convierte la promesa abstracta en compromiso concreto.
-         Con sello monograma "l." — actúa como acta / estampilla notarial. -->
-    <section class="anchor" aria-labelledby="anchor-title">
-      <div class="anchor__inner">
-        <span class="anchor__mark" aria-hidden="true">l<span class="anchor__mark-dot">.</span></span>
-        <span class="anchor__eyebrow" id="anchor-title">Compromiso</span>
-        <p class="anchor__text">
-          Primera propiedad · <em>Departamento en Palermo, CABA</em> · Q4 2026
-        </p>
+        <p class="manifesto__signature">— El equipo de realto, Buenos Aires, 2026.</p>
       </div>
     </section>
 
@@ -128,16 +116,6 @@
             </span>
             <h3 class="world__title" id="w1-title">El ladrillo, <em>en pedacitos.</em></h3>
             <p class="world__desc">Comprá tu parte de departamentos, locales y edificios argentinos. Cobrás renta mensual en dólares y ves la escritura desde el primer día.</p>
-            <div class="world__action">
-              <span class="world__status">
-                <span class="world__status-dot" aria-hidden="true"></span> Muy pronto
-              </span>
-              <form class="notify-form" data-notify="propiedades" novalidate>
-                <input class="notify-form__input" type="email" name="email" required placeholder="Tu correo" aria-label="Correo para avisarte de Propiedades">
-                <button class="notify-form__submit" type="submit">Avisame</button>
-                <span class="notify-form__success" role="status">✓ Te avisamos</span>
-              </form>
-            </div>
           </div>
 
           <div class="world__visual" aria-hidden="true">
@@ -184,16 +162,6 @@
             </span>
             <h3 class="world__title" id="w4-title">Modelos probados, <em>plata en la mesa.</em></h3>
             <p class="world__desc">Franquicias operativas que reparten sus resultados mes a mes. Vas a saber cuánto vendió cada local y qué te toca a vos.</p>
-            <div class="world__action">
-              <span class="world__status">
-                <span class="world__status-dot" aria-hidden="true"></span> Muy pronto
-              </span>
-              <form class="notify-form" data-notify="franquicias" novalidate>
-                <input class="notify-form__input" type="email" name="email" required placeholder="Tu correo" aria-label="Correo para avisarte de Franquicias">
-                <button class="notify-form__submit" type="submit">Avisame</button>
-                <span class="notify-form__success" role="status">✓ Te avisamos</span>
-              </form>
-            </div>
           </div>
 
           <div class="world__visual" aria-hidden="true">
@@ -252,7 +220,7 @@
             <span class="how-step__number">03</span>
             <div>
               <h3 class="how-step__title">Cobrás renta</h3>
-              <p class="how-step__desc">Recibís lo que te corresponde cada mes, en dólares, en tu cuenta lucid. Retirás cuando quieras.</p>
+              <p class="how-step__desc">Recibís lo que te corresponde cada mes, en dólares, en tu cuenta realto. Retirás cuando quieras.</p>
             </div>
           </li>
         </ol>
@@ -273,7 +241,7 @@
           </div>
           <div class="respaldo-point">
             <div class="respaldo-point__label">Custodia</div>
-            <p class="respaldo-point__text">Los fondos estarán en cuentas segregadas. lucid no va a poder tocar tu plata sin tu autorización.</p>
+            <p class="respaldo-point__text">Los fondos estarán en cuentas segregadas. realto no va a poder tocar tu plata sin tu autorización.</p>
           </div>
           <div class="respaldo-point">
             <div class="respaldo-point__label">Documentación abierta</div>
@@ -303,11 +271,11 @@
           <li>
             <details class="faq-item">
               <summary class="faq-item__q">
-                <span class="faq-item__q-text">¿Qué pasa si lucid cierra?</span>
+                <span class="faq-item__q-text">¿Qué pasa si realto cierra?</span>
                 <span class="faq-item__q-icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-item__a">
-                <p>El activo no será de lucid: estará en un fideicomiso separado que sobrevive a la plataforma. Tu derecho queda registrado y el fiduciario responde por él.</p>
+                <p>El activo no será de realto: estará en un fideicomiso separado que sobrevive a la plataforma. Tu derecho queda registrado y el fiduciario responde por él.</p>
               </div>
             </details>
           </li>
@@ -318,7 +286,7 @@
                 <span class="faq-item__q-icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-item__a">
-                <p>Nunca lucid directamente: los fondos operarán por cuentas segregadas y la custodia de los valores por los canales regulados.</p>
+                <p>Nunca realto directamente: los fondos operarán por cuentas segregadas y la custodia de los valores por los canales regulados.</p>
               </div>
             </details>
           </li>
@@ -378,8 +346,8 @@
   <footer class="site-footer">
     <div class="site-footer__inner">
       <div class="site-footer__brand">
-        <span class="site-footer__wordmark" aria-label="lucid">
-          <span aria-hidden="true">luc<span class="wm-i">ı<span class="wm-dot"></span></span>d</span>
+        <span class="site-footer__wordmark" aria-label="realto">
+          <span aria-hidden="true">real<span class="wm-to">to</span></span>
         </span>
         <span class="site-footer__seals" style="text-align:left">© 2026 · Buenos Aires</span>
       </div>
@@ -389,6 +357,6 @@
     </div>
   </footer>
 
-  <script src="js/landing.js?v=15"></script>
+  <script src="js/landing.js"></script>
 </body>
 </html>
