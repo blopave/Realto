@@ -92,7 +92,7 @@ confirma se marca o queda afuera.
 
 **Quedó afuera:** usuarios de Bitso, Belo y Ripio en Argentina (sin fuente de la empresa), víctimas y montos totales de Generación Zoe y RainbowEx (cifras sin fuente judicial), confianza en bancos de Latinobarómetro y Edelman (no accesibles), una norma específica sobre influencers (no existe; solo advertencias), y si la Ley 24.240 se aplica a quien compra valores tokenizados (sin jurisprudencia revisada).
 
-**Validación pendiente:** ningún abogado revisó todavía la aplicación de estas normas a lucid; el documento lo dice en portada y en cada lectura propia.
+**Validación pendiente:** ningún abogado revisó todavía la aplicación de estas normas a realto; el documento lo dice en portada y en cada lectura propia.
 
 ---
 
@@ -108,7 +108,7 @@ confirma se marca o queda afuera.
 
 ## Actualización 7 · 24/09/2026 (road map con gráficos y capítulo de salida)
 
-**Qué se hizo:** a pedido del dueño, el road map se reescribió para que sea más simple y visual: diagramas nuevos en cada paso (circuito de la plata, proceso en una página, filtros del paso 1, caja legal, bifurcación de caminos, decisiones de una ficha, lista blanca, doble canal, ciclo mensual, esquema de lucid) y el detalle de proveedores, plazos y costos pasó a dos anexos. Se sumó el capítulo C, "Si querés vender tu parte", con la pregunta del dueño: cómo se vende una participación y qué ventaja da trabajar con varios PSAV. Un investigador leyó las RG completas en el Boletín Oficial, los prospectos en la AIF y los términos de cada plataforma.
+**Qué se hizo:** a pedido del dueño, el road map se reescribió para que sea más simple y visual: diagramas nuevos en cada paso (circuito de la plata, proceso en una página, filtros del paso 1, caja legal, bifurcación de caminos, decisiones de una ficha, lista blanca, doble canal, ciclo mensual, esquema de realto) y el detalle de proveedores, plazos y costos pasó a dos anexos. Se sumó el capítulo C, "Si querés vender tu parte", con la pregunta del dueño: cómo se vende una participación y qué ventaja da trabajar con varios PSAV. Un investigador leyó las RG completas en el Boletín Oficial, los prospectos en la AIF y los términos de cada plataforma.
 
 **Texto reescrito:** los diagramas y los textos acortados reusan datos ya auditados (actualizaciones 5 y 6); no suman cifras nuevas. Los rótulos de "quién participa" en cada paso son una síntesis del propio road map, no un dato externo. Los gráficos de costo de armado y de comisiones dibujan cifras ya confirmadas (Xcapit, prospectos de Landtoken I e ILLA Belgrano I, Prypco, Lofty).
 
@@ -176,11 +176,11 @@ confirma se marca o queda afuera.
 
 ---
 
-## Actualización 5 · 24/09/2026 (proveedores, costos y esquema de lucid)
+## Actualización 5 · 24/09/2026 (proveedores, costos y esquema de realto)
 
-**Qué se hizo:** relevamiento de todas las empresas que tokenizan en Argentina y de lo que cuesta, a pedido del equipo de lucid, que va a elegir proveedor por costo. Tres investigadores trabajaron en paralelo: registro de la CNV y régimen, costos, y proveedores faltantes. Cada dato que entró se volvió a controlar contra la fuente descargada (planilla del registro, prospectos, textos de las RG) o reabriendo la página.
+**Qué se hizo:** relevamiento de todas las empresas que tokenizan en Argentina y de lo que cuesta, a pedido del equipo de realto, que va a elegir proveedor por costo. Tres investigadores trabajaron en paralelo: registro de la CNV y régimen, costos, y proveedores faltantes. Cada dato que entró se volvió a controlar contra la fuente descargada (planilla del registro, prospectos, textos de las RG) o reabriendo la página.
 
-**Texto nuevo auditado** (road map: paso 4, paso 6, "Qué cuesta", "Qué significa esto para lucid"; informe: Partes VII, VIII, IX y XIII):
+**Texto nuevo auditado** (road map: paso 4, paso 6, "Qué cuesta", "Qué significa esto para realto"; informe: Partes VII, VIII, IX y XIII):
 
 | Afirmación | Fuente | Nivel | Veredicto |
 | --- | --- | --- | --- |
@@ -213,7 +213,7 @@ confirma se marca o queda afuera.
 - Volsmart figuraba como "depositario y comercializador": en ILLA Belgrano fue PSAV, titular del registro y proveedor tecnológico, y el comercializador fue otro.
 - Landtoken: la red pasa de "sin confirmar" a Polygon, y la lista de PSAV se completa.
 
-**El exchange del equipo:** el equipo de lucid informó en la sesión de trabajo que parte de su gente opera un exchange inscripto como PSAV. Entra como "según el equipo", sin nombre, hasta verificarlo en el registro.
+**El exchange del equipo:** el equipo de realto informó en la sesión de trabajo que parte de su gente opera un exchange inscripto como PSAV. Entra como "según el equipo", sin nombre, hasta verificarlo en el registro.
 
 ---
 
@@ -221,7 +221,7 @@ confirma se marca o queda afuera.
 
 **Qué se hizo:** revisión del informe desde el lector, sin cambiar datos salvo la corrección de abajo.
 - **Numeración:** había dos Partes VI y dos Partes X. El informe pasa a tener 14 partes (I–XIV).
-- **Nuevo orden:** los casos de inmuebles del mundo pasan a ser la Parte VI, junto a los casos globales. La lectura propia de lucid (demanda y plan de 180 días) pasa a la Parte XIII, "Qué significa para lucid". Las cifras y fuentes de las partes movidas no cambiaron.
+- **Nuevo orden:** los casos de inmuebles del mundo pasan a ser la Parte VI, junto a los casos globales. La lectura propia de realto (demanda y plan de 180 días) pasa a la Parte XIII, "Qué significa para realto". Las cifras y fuentes de las partes movidas no cambiaron.
 - **Repeticiones:** la historia de RealT estaba contada dos veces. Queda sólo en la Parte VI, con "Lo que enseña" y "Cómo se previene" y las dos fuentes de abril de 2026. La cifra de Chainalysis ya no se repite en el marco argentino.
 - **Lenguaje:** "fosos" pasa a ser "defensas". La tabla de formatos queda con ERC-20 y ERC-3643, y los otros tres sólo se mencionan.
 - **Supuestos marcados:** en la tabla de demanda, cada fila lleva una etiqueta "Dato" o "Supuesto".
@@ -410,3 +410,7 @@ Primera revisión del informe original, con tres agentes de verificación. Las c
 - El costo de €55.000–140.000 no tenía fuente.
 - El Banco Central no habilitó a los bancos a operar cripto.
 - Argentina "más avanzada que Colombia o México" no tiene fuente que lo compare.
+
+## Actualización 11 · 03/12/2026 (cambio de nombre)
+
+**Qué se hizo:** por decisión del dueño, el proyecto pasa a llamarse **realto** (antes lucid). Se cambió el nombre en los tres documentos, en los archivos y en la tipografía (Chillax). **No cambió ningún dato:** no hay cifras ni fuentes nuevas que auditar.

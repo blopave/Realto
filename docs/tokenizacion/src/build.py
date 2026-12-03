@@ -1,9 +1,9 @@
-"""Genera los documentos de tokenización de lucid (HTML listo para imprimir a PDF).
+"""Genera los documentos de tokenización de realto (HTML listo para imprimir a PDF).
 
 Uso, desde la raíz del repo:
     python3 docs/tokenizacion/src/build.py
 
-Escribe docs/tokenizacion/informe-tokenizacion-lucid.html y
+Escribe docs/tokenizacion/informe-tokenizacion-realto.html y
 docs/tokenizacion/roadmap-tokenizacion-inmuebles.html. El PDF se exporta desde
 ese HTML (ver docs/tokenizacion/README.md).
 """
@@ -96,14 +96,14 @@ def build(body_path,title,footer,out):
     b=re.sub(r'<span class="idx-p" data-for="([^"]+)"></span>',lambda m:f'<span class="idx-p" data-for="{m.group(1)}">{pages.get(m.group(1),"")}</span>',b)
     # cualquier enlace restante fuera de secciones: texto plano
     b=re.sub(r'<a href="[^"]*">(.*?)</a>',r'\1',b,flags=re.S)
-    c=css.replace('content:"lucid · Cómo tokenizar un inmueble en Argentina"',f'content:"{footer}"')
+    c=css.replace('content:"realto · Cómo tokenizar un inmueble en Argentina"',f'content:"{footer}"')
     page=f'<meta charset="utf-8">\n<title>{title}</title>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">\n<style>\n{fonts}\n{c}\n{EXTRA}\n{diagrams}\n</style>\n{b}\n<script>{js}</script>\n'
     open(out,'w',encoding='utf-8').write(page)
     print(out, len(page), page.count('<a '))
 DOCS=[
-    ('informe.body.html','Tokenización: el mundo y Argentina','lucid · Informe: tokenización en el mundo y en Argentina','informe-tokenizacion-lucid.html'),
-    ('roadmap.body.html','Road map de tokenización','lucid · Road map: cómo tokenizar un inmueble en Argentina','roadmap-tokenizacion-inmuebles.html'),
-    ('estrategia.body.html','Estrategia de venta','lucid · Estrategia de venta de inmuebles tokenizados','estrategia-venta-inmuebles-tokenizados.html'),
+    ('informe.body.html','Tokenización: el mundo y Argentina','realto · Informe: tokenización en el mundo y en Argentina','informe-tokenizacion-realto.html'),
+    ('roadmap.body.html','Road map de tokenización','realto · Road map: cómo tokenizar un inmueble en Argentina','roadmap-tokenizacion-inmuebles.html'),
+    ('estrategia.body.html','Estrategia de venta','realto · Estrategia de venta de inmuebles tokenizados','estrategia-venta-inmuebles-tokenizados.html'),
 ]
 if __name__=='__main__':
     for body,title,footer,out in DOCS:
