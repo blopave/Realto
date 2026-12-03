@@ -1,0 +1,228 @@
+/* =====================================================================
+   Edición en papel: fondo blanco, una tinta y un acento.
+   Referencias: informes del FSB (2024) y Citi GPS (2026) sobre
+   tokenización: página blanca, cuerpo de 10 pt, títulos en el color
+   institucional, cajas grises sin borde, figuras numeradas con su fuente,
+   tablas con filetes horizontales y encabezado/pie corrido.
+   Se carga después de todo lo demás y sólo pisa lo necesario.
+   ===================================================================== */
+:root{
+  color-scheme:light;
+  --bg:#FFFFFF; --bg-1:#F5F6F8; --bg-2:#EFF1F4; --bg-3:#E2E6EB;
+  --ink:#14213A;                     /* azul tinta: títulos */
+  --text-primary:#161B24; --text-secondary:#363E4B; --text-muted:#6A7280; --text-disabled:#A8AEB8;
+  --border:#E3E6EA; --border-strong:#C9CED6; --border-focus:#C68A1E;
+  --brand:#C68A1E; --brand-ink:#8F5E08; --brand-tint:#FBF4E4;
+  --world-propiedades:#B5582F; --world-propiedades-tint:#F9EEE8; --world-propiedades-ink:#93401C;
+  --world-bonos:#2B61AE; --world-bonos-tint:#EAF0F9; --world-bonos-ink:#1F4E92;
+  --positive:#2D7A4C; --negative:#B3302B;
+  /* Tipografía de informe (decisión del dueño, 03/12/2026): Chillax queda sólo
+     para el wordmark. Texto corrido en Source Serif 4; títulos, tablas,
+     gráficos y rótulos en Source Sans 3 (misma familia, de Adobe); la
+     monoespaciada sólo para direcciones web. */
+  --font-display:'Source Sans 3','Helvetica Neue',Arial,sans-serif;
+  --font-body:'Source Sans 3','Helvetica Neue',Arial,sans-serif;
+  --font-mono:'Source Sans 3','Helvetica Neue',Arial,sans-serif;
+  --font-serif:'Source Serif 4',Georgia,serif;
+  --font-code:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --radius-sm:3px; --radius-lg:4px;
+}
+html,body{background:#fff!important}
+code,.src-group li code,.notes li code{font-family:var(--font-code)}
+
+/* ---------- texto ---------- */
+p,ul,ol{color:var(--text-secondary)}
+p{line-height:1.62}
+p.lead{color:var(--text-primary);font-size:1.1rem;line-height:1.55}
+strong,b{color:var(--text-primary)}
+h2,h3,.cover h1,.part h2{color:var(--ink)}
+h2{font-size:2.05rem;letter-spacing:-.015em;margin-bottom:16px}
+h2 em,h3 em{color:var(--brand-ink)}
+h3{font-size:1.2rem;margin:34px 0 10px}
+h4{color:var(--ink)}
+a{color:inherit}
+
+/* rótulos: versalitas sobrias en lugar de monoespaciada */
+.ch__label,.note__k,.recap__k,.quiz__k,.example__k,.eyebrow,.case__where,.step-title,
+.notes__k,.part__k,.toc2__k span,.outcome span,.struct dt,.type dt,.role .ex,.node .who,
+.tag,.gl-tags span,.guide-parts .k,.case__lesson::before,.risk .fix::before,.gl-own,.tbl tr.grp td,.idx-k,.fraction__cap{
+  font-family:var(--font-body);font-weight:600;letter-spacing:.07em}
+.ch__label,.note__k,.recap__k,.quiz__k,.example__k{font-size:10px;color:var(--brand-ink)}
+.case__where,.step-title,.part__k{font-size:10px;color:var(--text-muted)}
+th{font-family:var(--font-body);font-weight:600;font-size:10px;letter-spacing:.06em;color:var(--ink);background:transparent!important}
+
+/* ---------- cajas: grises, sin borde, esquinas casi rectas ---------- */
+.note,.fig,.pair > div,.struct,.road,.model,.type,.risk,.role,.case,.case__nums,.example,.outcome,
+.recap,.quiz,.guide-parts > div,.checks fieldset,.facts,.gate,.decide__q,.decide__a div,.pillars li,
+.anatomy__item,.c6,.node,.chain span,.journey .who span,.tbl,.tip,.exit{border-radius:var(--radius-sm)!important}
+.note{background:var(--bg-1);border:0;padding:18px 22px}
+.note--warn{background:#FBEFEE}
+.recap{background:var(--bg-1);border:0;border-left:3px solid var(--brand)}
+.outcome{background:var(--brand-tint);border:0;border-left:3px solid var(--brand)}
+.outcome p{color:var(--text-primary)}
+.example{background:#fff;border:1px solid var(--border-strong);border-top:3px solid var(--brand)}
+.quiz{background:#fff;border:1px solid var(--border-strong)}
+.quiz li{color:var(--text-primary)}
+.case,.struct,.road,.type,.risk,.role,.pair > div,.c6,.pillars li,.model,.guide-parts > div,.checks fieldset{
+  background:#fff;border:1px solid var(--border)}
+.case{border-top:3px solid var(--ink)}
+.case--fail{border-top-color:var(--negative)}
+.case__nums{background:var(--border);border-color:var(--border)}
+.case__nums div{background:var(--bg-1)}
+.road--pub{border-top:3px solid var(--world-bonos)} .road--priv{border-top:3px solid var(--world-propiedades)}
+.role--own,.node--core{background:var(--brand-tint)!important;border-color:var(--brand)!important}
+.gate,.decide__q,.anatomy__item,.node{background:var(--bg-1);border-color:var(--border)}
+.gate--ok{background:#EEF6F1!important;border-color:#9CC9AE!important}
+.decide__a div{background:#fff}
+.decide__a .si{border-color:#9CC9AE}
+.c6--fail{border-color:#E2A9A6}
+.chain span{background:var(--bg-2)}
+.chain span.me{background:var(--brand-tint);border-color:var(--brand)}
+
+/* ---------- figuras: numeradas, con filete y fuente ---------- */
+.fig{background:transparent;border:0;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--border-strong);border-radius:0!important;padding:12px 0 16px}
+.fig__title{color:var(--ink);font-size:.98rem}
+.fig__n{display:block;margin-bottom:3px;font-size:10px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-ink)}
+.fig__sub{color:var(--text-muted)}
+figcaption{color:var(--text-muted);font-size:.8rem}
+
+/* ---------- tablas: filetes horizontales ---------- */
+.tbl{border:0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);border-radius:0!important}
+th{border-bottom:1px solid var(--ink)}
+td{border-bottom:1px solid var(--border)}
+tr:last-child td{border-bottom:0}
+td:first-child{color:var(--text-primary)}
+.tbl tr.grp td{background:var(--bg-1);color:var(--brand-ink)}
+
+/* ---------- etiquetas ---------- */
+.tag{border-color:var(--border-strong);color:var(--text-secondary);background:#fff}
+.tag--pub{border-color:#9DB6DC} .tag--priv{border-color:#DDAE97} .tag--new{border-color:#E3C17F}
+sup.fn{font-family:var(--font-body);font-weight:600;color:var(--brand-ink)}
+
+/* ---------- aperturas de capítulo ---------- */
+.step-open{border-bottom:1px solid var(--border-strong);padding-bottom:14px;margin-bottom:18px}
+.step-num{color:var(--brand);font-style:normal;font-weight:600;font-size:3.6rem;letter-spacing:-.03em}
+.step-open--alt .step-num{color:var(--ink)}
+.step-bar i{background:var(--bg-3)} .step-bar i.on{background:var(--brand)}
+section.ch > h2:first-of-type{margin-top:6px}
+
+/* ---------- portada ---------- */
+.wordmark{color:var(--ink)}
+.cover h1{color:var(--ink)}
+.cover h1 em{color:var(--brand)}
+.cover__lead{color:var(--text-secondary)}
+.facts{background:var(--border-strong);border:0;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);border-radius:0!important;gap:0}
+.fact{background:#fff;border-left:1px solid var(--border)}
+.fact:first-child{border-left:0}
+.fact b{font-weight:500;color:var(--ink);letter-spacing:-.01em}
+.fraction i{background:var(--bg-3)}
+
+/* ---------- índice ---------- */
+.toc2 .n,.toc2 .idx-p{font-weight:500}
+.toc2 .n{color:var(--brand-ink)}
+.toc2 .t b{color:var(--ink)}
+.toc2__k{border-bottom:1.5px solid var(--ink)}
+.toc2__k b{color:var(--ink)}
+.toc2 .idx-p{color:var(--ink)}
+
+/* ---------- portadillas de parte ---------- */
+.part__n{color:var(--brand);font-weight:600}
+.part__list{border-top:1.5px solid var(--ink)}
+.part__list li span{font-family:var(--font-body);font-weight:600;color:var(--brand-ink)}
+
+/* ---------- fuentes y notas ---------- */
+.src-k{color:var(--ink);border-bottom:1px solid var(--ink)}
+.src-k span,.src-group li span,.notes li span{font-family:var(--font-body);font-weight:600;color:var(--brand-ink)}
+.src-group li b{color:var(--text-primary)}
+
+/* ---------- glosario y preguntas ---------- */
+.gloss dt{font-family:var(--font-body);font-weight:600;color:var(--ink)}
+.qs li::before{font-family:var(--font-body);font-weight:600;color:var(--brand-ink)}
+.hitos time{font-family:var(--font-body);font-weight:600;color:var(--text-muted)}
+
+.pgmark{color:#fff!important}
+
+/* ---------- página ---------- */
+@page{size:A4;margin:20mm 19mm 18mm;background:#fff;
+  @top-left{content:"realto  ·  Tokenización, de punta a punta";font-family:'Source Sans 3',Arial,sans-serif;font-size:7.5pt;color:#6A7280;vertical-align:bottom;padding-bottom:3mm;border-bottom:.5pt solid #C9CED6}
+  @top-right{content:"Guía de formación  ·  Diciembre 2026";font-family:'Source Sans 3',Arial,sans-serif;font-size:7.5pt;color:#6A7280;vertical-align:bottom;padding-bottom:3mm;border-bottom:.5pt solid #C9CED6}
+  @bottom-left{content:none}
+  @bottom-right{content:counter(page);font-family:'Source Sans 3',Arial,sans-serif;font-size:8pt;font-weight:600;color:#14213A}}
+@page :first{@top-left{content:none;border:0}@top-right{content:none;border:0}@bottom-right{content:none}}
+@page part{@top-left{content:none;border:0}@top-right{content:none;border:0}}
+section.part{page:part}
+@media print{
+  html{font-size:13.6px}
+  html,body{background:#fff!important}
+  .cover{min-height:245mm}
+}
+
+/* =====================================================================
+   Tipografía de informe
+   ===================================================================== */
+body{font-variant-numeric:lining-nums tabular-nums}
+.wordmark{font-family:'Chillax',sans-serif!important;font-weight:600;letter-spacing:-.03em}
+/* texto corrido: serif, justificado con cortes en castellano */
+section.ch > p:not([class]),section.ch > p.lead,section.ch > ul:not([class]) > li,section.ch > ol:not([class]) > li,
+.faq p,.part__lead,.cover__lead,section.ch > div:not([class]) > p:not([class]){
+  font-family:var(--font-serif);font-size:1.04rem;line-height:1.58;color:#2A303A;
+  font-variant-numeric:proportional-nums oldstyle-nums}
+section.ch > p:not([class]),section.ch > div:not([class]) > p:not([class]){text-align:justify;hyphens:auto;-webkit-hyphens:auto;max-width:44em}
+section.ch > p.lead{font-family:var(--font-serif);font-size:1.16rem;line-height:1.5;color:var(--text-primary);text-align:left;hyphens:manual}
+section.ch > ul:not([class]),section.ch > ol:not([class]){max-width:44em}
+section.ch > ul:not([class]) > li,section.ch > ol:not([class]) > li{margin-bottom:6px}
+section.ch > p strong,section.ch > ul > li strong{font-weight:600}
+/* títulos: sans, una sola tinta */
+h2,h3,h4,.cover h1,.part h2{font-family:var(--font-display);letter-spacing:-.012em}
+h2{font-weight:700;font-size:1.95rem;line-height:1.15}
+h2 em,h3 em,.cover h1 em{font-style:normal;font-weight:400;color:#4A5568}
+h3{font-weight:700;font-size:1.18rem}
+.cover h1{font-weight:700;font-size:3.3rem;line-height:1.04;letter-spacing:-.02em}
+.cover h1 em{color:var(--brand-ink)}
+.step-num,.part__n{font-family:var(--font-display);font-style:normal;font-weight:300;letter-spacing:-.02em}
+.step-num{font-size:3.4rem}
+.part__n{font-size:6rem}
+.case h4,.struct h4,.road h4,.type h4,.example h4,.faq h4{font-family:var(--font-display);font-weight:700;letter-spacing:-.005em}
+.fact b{font-weight:600;font-size:1.5rem}
+.toc2 .t b{font-weight:600;font-size:1.05rem}
+.toc2__k b{font-weight:700}
+/* rótulos */
+.ch__label,.note__k,.recap__k,.quiz__k,.example__k,.fig__n,th{font-weight:700}
+/* cajas y figuras en sans, apenas más chicas que el cuerpo */
+.note p,.note li,.recap li,.outcome p,.example p,.case p,.quiz li{font-size:.95rem;line-height:1.5}
+/* cajas: el texto usa todo el ancho de la caja */
+.case p,.note p,.note ul,.example p,.recap ul,.recap li,.risk p,.role p,.struct p,.type dd,figcaption,.fig__sub,.road ol,.c6 p,.pillars li{max-width:none}
+.guide-foot{font-size:.78rem;line-height:1.5;color:var(--text-muted)}
+.eyebrow{font-family:var(--font-display);font-weight:700;font-size:10px;letter-spacing:.08em;color:var(--brand-ink)}
+
+/* ---------- ajuste fino de paginación: secciones que dejaban una página casi vacía ---------- */
+.faq{display:block}
+.ch.tight p{margin-bottom:11px}
+.ch.tight h3{margin-top:24px}
+.ch.tight .recap{margin-top:16px;padding:12px 18px}
+.ch.tight .quiz{margin-top:18px;padding:14px 18px}
+.ch.tight .note{margin:16px 0;padding:13px 18px}
+.ch.tight .fig{padding:8px 0 10px}
+.ch.tight .cases,.ch.tight .structs,.ch.tight .risks{gap:10px;margin:14px 0}
+.ch.tight .tbl{margin:14px 0 18px}
+.ch.tight th,.ch.tight td{padding-top:8px;padding-bottom:8px}
+.ch.tight2 section.ch > p:not([class]),.ch.tight2 > p:not([class]),.ch.tight2 > ul:not([class]) > li{font-size:.99rem;line-height:1.5}
+.ch.tight2 .case p,.ch.tight2 .note p{font-size:.9rem}
+.ch.tight2 .gloss div{padding:8px 0}
+.ch.tight2 .case,.ch.tight2 .struct{padding:12px 16px;gap:7px}
+.ch.tight2 .case h4,.ch.tight2 .struct h4{font-size:1.08rem}
+.ch.tight2 .cases,.ch.tight2 .structs{margin:10px 0;gap:8px}
+.ch.tight2 .checks{margin:10px 0}
+.ch.tight2 .checks label{padding:4px 0}
+.ch.tight2 .note{margin:10px 0;padding:11px 16px}
+.ch.tight2 .recap{margin-top:10px}
+.ch.tight2 .recap li{font-size:.9rem}
+.ch.tight2 h3{margin:16px 0 8px}
+.ch.tight2 .fig{padding:6px 0 8px}
+.ch.tight3 > p:not([class]),.ch.tight3 > ul:not([class]) > li,.ch.tight3 > p.lead{font-size:.95rem;line-height:1.45;margin-bottom:8px}
+.ch.tight3 .step-open{padding-bottom:8px;margin-bottom:10px}
+.ch.tight3 h2{margin-bottom:10px}
+.ch.tight3 .outcome{margin:2px 0 12px;padding:9px 14px}
+.ch.tight3 .case p,.ch.tight3 .note p,.ch.tight3 .struct p,.ch.tight3 figcaption{font-size:.86rem;line-height:1.42}
+.ch.tight3 .recap{padding:10px 16px}
+.src-line{font-size:.8rem;line-height:1.5;color:var(--text-muted);max-width:none}

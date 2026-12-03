@@ -43,6 +43,12 @@ En el hero de la landing el wordmark es un `<text>` SVG; el "to" es el tspan
 **Prohibidas en este proyecto:** Zodiak y Switzer (las de lucid), Unbounded,
 Geist, Geist Mono, Inter, cualquier serif genérica del sistema.
 
+**Excepción: documentos impresos (decisión del dueño, 03/12/2026).** En los
+PDF de formación Chillax queda sólo para el wordmark. El texto corrido va en
+**Source Serif 4** y los títulos, tablas, gráficos y rótulos en **Source Sans 3**
+(Google Fonts); JetBrains Mono sólo para direcciones web. Se define en
+`docs/tokenizacion/src/paper.css`.
+
 Los tokens (`css/tokens.css`) son la fuente de verdad — nunca se define una
 `font-family` a mano fuera de ese archivo.
 
@@ -65,6 +71,14 @@ propio (`--world-propiedades`, `--world-bonos`, `--world-acciones`,
 
 **No inventar colores nuevos.** Si se necesita un valor nuevo, se agrega como
 token en `tokens.css` y desde ahí se usa.
+
+**Excepción: documentos impresos (decisión del dueño, 03/12/2026).** Los PDF
+de formación van en **edición papel**: fondo blanco, títulos en azul tinta
+(`--ink` #14213A), cuerpo gris carbón y el ámbar sólo como acento (en papel se
+oscurece a `--brand` #C68A1E / `--brand-ink` #8F5E08 para que se lea). El
+wordmark en papel es "real" en tinta + "to" en ámbar. Los tokens de esa
+edición viven en `docs/tokenizacion/src/paper.css`; la web sigue en
+"Mercado nocturno".
 
 ---
 
@@ -152,7 +166,10 @@ Palermo · Q4 2026" es un compromiso, no una afirmación regulatoria).
 - `img/og.png` se rasteriza con Playwright: servir el repo, abrir `img/og.svg`
   a 1200×630 y sacar screenshot. En este Mac (macOS 12) anda Playwright de
   Node 1.48 (`npm i playwright@1.48.2`); el de Python nuevo no arranca. Los
-  PDF de `docs/tokenizacion/` se exportan igual.
+  PDF de `docs/tokenizacion/` se exportan igual, pero con
+  `chromium.launch({channel:'chrome'})` (el Chrome instalado): el Chromium de
+  Playwright 1.48 no dibuja los márgenes de `@page` (encabezado y número de
+  página).
 
 - **`--text-muted` — RESUELTO (jul 2026).** Con aprobación del dueño se subió
   de `#6D7D93` a `#899AAF` para pasar WCAG AA (≥4.5) en cuerpo chico sobre las
@@ -164,12 +181,14 @@ Palermo · Q4 2026" es un compromiso, no una afirmación regulatoria).
 
 ## 9. Documentos vivos de tokenización
 
-`docs/tokenizacion/` guarda dos documentos que acompañan al producto:
+`docs/tokenizacion/` guarda la **guía única** `guia-tokenizacion-realto.pdf` (03/12/2026, fuente `src/guia.body.html`): une el informe, el road map y la estrategia, con los mercados comparados y el régimen argentino por dentro. Es el documento de formación del equipo. Los anteriores quedan como archivo:
 
 - **Informe completo** (`informe-tokenizacion-realto.pdf`): panorama de la
   tokenización en el mundo y en Argentina, con casos reales verificados.
 - **Road map** (`roadmap-tokenizacion-inmuebles.pdf`): cómo tokenizar un
-  inmueble en Argentina, fase por fase, con ejemplos reales.
+  activo en Argentina en ocho pasos (desde que el dueño llega a realto hasta la
+  vida del activo), con ejemplos reales; el capítulo D cubre franquicias
+  (03/12/2026).
 
 Reglas (decisión del dueño, sep 2026):
 

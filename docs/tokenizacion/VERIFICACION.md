@@ -414,3 +414,85 @@ Primera revisión del informe original, con tres agentes de verificación. Las c
 ## Actualización 11 · 03/12/2026 (cambio de nombre)
 
 **Qué se hizo:** por decisión del dueño, el proyecto pasa a llamarse **realto** (antes lucid). Se cambió el nombre en los tres documentos, en los archivos y en la tipografía (Chillax). **No cambió ningún dato:** no hay cifras ni fuentes nuevas que auditar.
+
+## Actualización 12 · 03/12/2026 (road map en ocho pasos y franquicias)
+
+**Qué se hizo:** a pedido del dueño, el road map pasó de siete a ocho pasos con un paso 1 nuevo, «Recibir el activo», y el capítulo D sumó las franquicias. Dos investigadores abrieron y leyeron cada fuente ese día. Las fichas completas, con todas las fuentes revisadas, quedaron en la sesión de trabajo; acá va lo que entró al texto.
+
+**Paso 1 · Recibir el activo**
+
+| Afirmación | Fuente | Nivel | Veredicto |
+| --- | --- | --- | --- |
+| Reental: presentación, due diligence con comité, SPV y tokenización; pide historial demostrable, renta clara y control del activo; desde 500.000 €; cita «No financiamos operaciones sin estructura clara…» | Reental, página para promotores | A | Confirmado como proceso publicado |
+| Brick-ly: zona turística, operador con experiencia, papeles en orden, renta o plusvalía demostrable; publicar gratis y comisión por ficha vendida, sin porcentaje | Brick-ly, página «Propietarios» | A | Confirmado. El plazo de 2 a 6 semanas es C: no entró |
+| Metro Futuro: para postular hace falta derechos sobre la tierra, estructura jurídica definida o planos aprobados; primer paso, auditoría | Portal de desarrolladores de Metro Futuro | A | Confirmado |
+| Lofty: aprueba según ocupación, estado, ubicación e historial; inspección; pocos vendedores con historial; si no se vende a tiempo, prórroga o devolución | FAQ oficial de Lofty | A | Confirmado (FAQ sin fecha). Se omitió el «menos de 5» por poder estar desactualizado |
+| Bricks.co: proyectos de 200.000 € a 5 M€; recomienda aporte propio de 15–20% | FAQ de Bricks.co | A | Confirmado |
+| EquityMultiple: aporte mínimo del promotor de 10% | Hoja de condiciones JV Equity (2022) | A | Confirmado para 2022; se aclara el año |
+| Ninguna plataforma de tokenización publica su contrato de entrada ni un porcentaje de retención del dueño | Búsqueda en las plataformas de arriba y en Arrived, Republic, Securitize, R3AL Blocks, Pala | — | Hallazgo por ausencia |
+| Prypco Mint: sólo empresas con licencia VARA, sólo propiedades terminadas, y el Departamento de Tierras valida el precio antes de aprobar | Comunicado del DLD, vía Zawya (may 2025) | A | Confirmado |
+| RealT: fichas de 39 casas cuya compra no cerró; en 2026 un administrador externo controla unas 700 | Outlier Media vía Michigan Public; Michigan Public; BridgeDetroit | B+B | Confirmado; las 39 casas, «según una investigación» |
+| Revisar el consentimiento de acreedores hipotecarios; el registro de la propiedad manda sobre la ficha | Gardiner Roberts, Legal 500 (jul 2026) | B | Criterio jurídico, presentado como tal |
+| El régimen de la CNV tokeniza a través de fideicomisos financieros o fondos cerrados con oferta pública | RG 1069, Boletín Oficial | A | Confirmado |
+
+**Capítulo D · Franquicias**
+
+| Afirmación | Fuente | Nivel | Veredicto |
+| --- | --- | --- | --- |
+| Sin franquicias ni locales tokenizados dentro del régimen de la CNV al 03/12/2026 | Búsqueda en prensa, plataformas y registro de PSAV de la CNV | A (registro) | Hallazgo por ausencia |
+| Nacionsushi / Malbec Capital Market: USD 2,5M desde USD 100, sin estructura publicada | iProUP; ebizLatam; Punto Biz (misma gacetilla) | C | «Según la empresa» |
+| RG 1150: acciones, ON, CEDEARs, fideicomisos financieros y FCI cerrados con activos del mundo real, entre otros; prueba hasta el 31/12/2027 | RG 1150, texto en argentina.gob.ar | A | Confirmado |
+| RG 1069 no define «activos del mundo real» | Boletín Oficial | A | Confirmado. Los tres caminos para una franquicia se rotulan como lectura propia |
+| CCyC: arts. 1514 (información de dos años), 1516 y 1506 (plazo mínimo de 4 años), 1518 a (cesión de derechos dinerarios salvo pacto) y c (no mudar el local), 1520 (el franquiciante no responde por la rentabilidad) | CCyC, InfoLEG | A | Confirmado |
+| Lista de revisión: marcas, juicios, franquiciados actuales y los que se fueron; transferencia sujeta al franquiciante | Guía de la OMPI adaptada a la Argentina | A | Confirmado |
+| Rubros obligatorios de información al franquiciado en EE.UU. | FTC, 16 CFR 436.5 (Cornell LII) | A | Confirmado; referencia, no rige en Argentina |
+| Habilitación de actividad económica en CABA | GCBA | A | Confirmado (sólo CABA) |
+| Mainvest cerró en junio de 2024; los negocios siguieron obligados a pagar | Startland News; Crowdfunded Wealth | B+B | Confirmado |
+| BrewDog: unos 200.000 minoristas; venta por £33M de marcas, fábrica y 11 bares; 38 bares cerrados | SLTN; STV; VinePair | B+B | Confirmado. «Sin retorno a los accionistas», según los administradores citados por SLTN (B, una) |
+| Flyfish Club: multa de USD 750.000 por vender membresías digitales como «ingreso pasivo» | SEC, Release 33-11305 | A | Confirmado |
+| AAMF: 47% de las marcas con retornos menores a los planeados en el 1.er semestre de 2026 | Forbes Argentina | B (una) | «Según un relevamiento de la AAMF publicado por Forbes» |
+
+**Quedó afuera:** FAT Brands (no se confirmó qué cobraron los accionistas), FriesDAO (cripto especulativa), los datos de Honeycomb, Grupo MIZ y tokeni.ar (C sin casos), el «40% de las franquicias son gastronomía» (sin fuente) y los plazos y tasas de aceptación que sólo declaran las empresas.
+
+## Actualización 13 · 03/12/2026 (guía única y mercados comparados)
+
+**Qué se hizo:** a pedido del dueño, el informe, el road map y la estrategia se unieron en un solo documento, `guia-tokenizacion-realto.pdf` («Tokenización, de punta a punta»). Una auditoría de contenido marcó superposiciones, contradicciones y huecos; tres investigadores sumaron los mercados probados (Asia y Europa; América y el Golfo) y los huecos del régimen argentino. Cada fuente se abrió y se leyó el 03/12/2026. Capítulos nuevos: 7 («Los mercados que funcionan, lado a lado») y 10 («El régimen, por dentro»), y preguntas de repaso por parte.
+
+**Cifras actualizadas al 03/12/2026 (RWA.xyz, A):** en circulación USD 41.720M; representados USD 517.690M; bonos del Tesoro USD 14.270M y 87.365 tenedores; BUIDL USD 1.540M y 101 tenedores; USDY USD 2.378M; WTGXX USD 707M; Securitize USD 3.530M; inmuebles USD 233,67M en circulación y USD 1.830M representados, 98 activos.
+
+**Mercados comparados**
+
+| Afirmación | Fuente | Nivel | Veredicto |
+| --- | --- | --- | --- |
+| Japón: ¥195.726M en 25 emisiones en el año fiscal 2025; ¥56.683M en 17 el anterior | JSDA y JSTOA, estadística oficial (02/11/2026) | A | Confirmado (lectura propia de la planilla) |
+| Japón: unos ¥260.000M en fichas inmobiliarias acumuladas a dic 2025, cerca del 90% | Daiwa Institute of Research | B | Coincide con la estadística oficial |
+| Modelo japonés de cuatro roles (gestor, casas de bolsa, banco fiduciario con registro) | Comunicado de MUFG Trust, Kenedix, Nomura y SBI (2021) | A | Confirmado |
+| Dormy Inn Kobe: ¥3.520M, 35.200 unidades de ¥100.000, plazo 14 años y 9 meses | Comunicado de los emisores (25/12/2023) | A | Confirmado |
+| Rendimiento previsto 3,0–5,5% (promedio 3,9%), endeudamiento promedio 59%; 7 fichas inmobiliarias en el sistema de negociación a dic 2025 | SMTRI; Daiwa Institute | B (una cada uno) | Rotulados «según» |
+| UE: 9 infraestructuras del régimen piloto al 26/11/2026; negociación «extremadamente limitada» al 31/05/2025 | ESMA | A | Confirmado |
+| Suiza: ley DLT desde 2021; primera plataforma sólo para entidades supervisadas | FINMA | A | Confirmado |
+| EE.UU.: Regla 506, Reg A (tope USD 75M y 10% por inversor), Regla 144 (6 a 12 meses) | 17 CFR (Cornell LII) | A | Confirmado |
+| SEC: un valor tokenizado sigue siendo un valor; con tokenización de terceros, el inversor carga su riesgo | Declaración del personal de la SEC (28/01/2026) | A | Confirmado. «Regulation Crypto Assets» no cubre valores tokenizados: se corrigió el hito de ago 2026 |
+| Dubái: meta AED 60.000M a 2033 (7%); reventa en piloto desde el 20/02/2026 con unas 7,8 millones de fichas | Dubai Media Office | A | Confirmado; la meta va como meta |
+| Brasil: Res. CVM 88 (R$ 15M por oferta, R$ 20.000 por año por inversor, no puede llamarse «mercado secundario»); el registro en red no equivale a titularidad | CVM | A | Confirmado |
+| Brasil: Rio Grande do Sul suspendió el 24/10/2025; São Paulo prohibió con norma publicada el 23/01/2026 | Registro de Imóveis do Brasil; IRIB | B+B | Se corrigió «desde octubre de 2025, los tribunales» |
+| FMI: lo que le falta al mercado para crecer | FMI, GFSR oct 2026, cap. 3 | A | Confirmado |
+
+**Régimen argentino**
+
+| Afirmación | Fuente | Nivel | Veredicto |
+| --- | --- | --- | --- |
+| RG 1172 (14/10/2026, vigente desde el 16/10): reemplaza el Título XIV, Capítulo III y renumera; leyenda art. 6, comisiones art. 32, publicidad art. 33 (excepción para valores tokenizados autorizados), nombre art. 34, derivación art. 35 | Boletín Oficial; texto en argentina.gob.ar | A | Confirmado. Se actualizaron las citas de la estrategia |
+| Cinco categorías de PSAV y patrimonios mínimos (arts. 9 y 10) | RG 1172 | A | Confirmado |
+| Registro: 83 PSAV, 37 con las cinco categorías; R3AL Blocks no figura; Bitso tiene 4 categorías | Planilla de la CNV (03/12/2026, conteo propio) | A | Confirmado. La diferencia 36→37 y la baja no identificada quedan abiertas |
+| Oferta privada: hasta 50 por reunión, 50 calificados + 30 no calificados invitados, 35 compradores (15 no calificados), advertencia firmada, reventa a 3 y 6 meses | NORMAS CNV Título XX, Capítulo I (RG 1088) | A | Confirmado |
+| Trámite: calificación de riesgo ya no obligatoria (RG 1159); sin listado si es 100% digital (RG 1087); aranceles y tasas al 03/12/2026 | NORMAS CNV; CNV, aranceles y tasas | A | Confirmado. «Condicionamientos» se explica como práctica |
+| Lavado: Res. UIF 49/2024 (PSAV), 78/2023 y 109/2026 (mercado de capitales); identidad biométrica a distancia | UIF | A | Confirmado |
+| Com. «A» 7506 vigente al 29/09/2026; restricción cruzada vigente al 26/11/2026 | BCRA, textos ordenados | A | Confirmado |
+| Ganancias (Ley 27.440, art. 205), Bienes Personales (ARCA), impuesto al cheque (Decreto 475/2026) | Normas citadas | A | Confirmado; Bienes Personales gravado es lectura propia. Sellos, IVA e Ingresos Brutos sin confirmar |
+| 31/12/2027: lo emitido sigue valiendo; después no hay emisiones digitales nuevas | NORMAS CNV Título XXII, art. 38 | A | Confirmado; sin prórroga al 03/12/2026 |
+| INDEC: USD 260.402M en billetes y depósitos de «otros sectores» al 30/06/2026 | INDEC (29/09/2026) | A | Reemplaza el dato al 31/03/2026 |
+
+**Otras correcciones:** «2 inmuebles con oferta pública» pasó a 3 (con Espacio Añelo); la DTCC «lanzó» el 28/10/2026; RealT «acepta ceder el control»; los montos de entrada «USD 50–100» en el mensaje de realto se reemplazaron por «montos chicos» (Auditoría 2, canon §4); se reordenó la línea de tiempo argentina; se unificaron el glosario, las decisiones abiertas y las pruebas de confianza.
+
+**Sigue pendiente:** si las fichas de ILLA Belgrano circulan; monto y resolución de Espacio Añelo en la AIF; qué PSAV se dio de baja; si se puede pagar con dólares digitales o pesos en los casos reales; sellos, IVA e Ingresos Brutos; criterio de la Ley 24.240 para inversores; el PSAV del equipo; la validación profesional.
