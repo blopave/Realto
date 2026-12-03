@@ -3,8 +3,7 @@
 Uso, desde la raíz del repo:
     python3 docs/tokenizacion/src/build.py
 
-Escribe docs/tokenizacion/informe-tokenizacion-realto.html y
-docs/tokenizacion/roadmap-tokenizacion-inmuebles.html. El PDF se exporta desde
+Escribe docs/tokenizacion/guia-tokenizacion-realto.html. El PDF se exporta desde
 ese HTML (ver docs/tokenizacion/README.md).
 """
 import re,html,os,json
@@ -236,9 +235,6 @@ def build(body_path,title,footer,out,mode='chapter',letra='K',theme='dark'):
     print(out, len(page), page.count('<a '))
 DOCS=[
     ('guia.body.html','Tokenización, de punta a punta','realto · Guía de tokenización','guia-tokenizacion-realto.html','end','G','paper'),
-    ('informe.body.html','Tokenización: el mundo y Argentina','realto · Informe: tokenización en el mundo y en Argentina','informe-tokenizacion-realto.html'),
-    ('roadmap.body.html','Road map de tokenización','realto · Road map: cómo tokenizar un activo en Argentina','roadmap-tokenizacion-inmuebles.html','end'),
-    ('estrategia.body.html','Estrategia de venta','realto · Estrategia de venta de inmuebles tokenizados','estrategia-venta-inmuebles-tokenizados.html'),
 ]
 if __name__=='__main__':
     for body,title,footer,out,*m in DOCS:

@@ -496,3 +496,8 @@ Primera revisión del informe original, con tres agentes de verificación. Las c
 **Otras correcciones:** «2 inmuebles con oferta pública» pasó a 3 (con Espacio Añelo); la DTCC «lanzó» el 28/10/2026; RealT «acepta ceder el control»; los montos de entrada «USD 50–100» en el mensaje de realto se reemplazaron por «montos chicos» (Auditoría 2, canon §4); se reordenó la línea de tiempo argentina; se unificaron el glosario, las decisiones abiertas y las pruebas de confianza.
 
 **Sigue pendiente:** si las fichas de ILLA Belgrano circulan; monto y resolución de Espacio Añelo en la AIF; qué PSAV se dio de baja; si se puede pagar con dólares digitales o pesos en los casos reales; sellos, IVA e Ingresos Brutos; criterio de la Ley 24.240 para inversores; el PSAV del equipo; la validación profesional.
+
+
+## Actualización 14 — 03/12/2026
+
+**Qué se hizo:** a pedido del dueño se borraron el informe, el road map y la estrategia de venta (PDF, HTML y fuentes `.body.html`). Su contenido ya estaba auditado dentro de la guía única (actualización 13); las entradas anteriores de este registro quedan como historia. La guía pasó a la edición papel (fondo blanco, Source Serif 4 + Source Sans 3) sin cambios de contenido, salvo dos recuadros reubicados (capítulos 14 y 34).

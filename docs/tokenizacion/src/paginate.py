@@ -9,7 +9,7 @@ import os,re,json,unicodedata
 import pypdf
 SRC=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.dirname(SRC)
 res={}
-for name in ['guia-tokenizacion-realto','informe-tokenizacion-realto','roadmap-tokenizacion-inmuebles','estrategia-venta-inmuebles-tokenizados']:
+for name in ['guia-tokenizacion-realto']:
     if not os.path.exists(os.path.join(OUT,name+'.pdf')): continue
     r=pypdf.PdfReader(os.path.join(OUT,name+'.pdf')); pages={}
     for i,p in enumerate(r.pages):

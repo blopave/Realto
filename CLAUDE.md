@@ -155,9 +155,8 @@ Palermo · Q4 2026" es un compromiso, no una afirmación regulatoria).
 │   ├── og.svg          # Open Graph — fuente vectorial
 │   └── og.png          # Open Graph 1200×630 rasterizado
 └── docs/
-    └── tokenizacion/   # Informe + road map de tokenización (ver §9)
-        ├── informe-tokenizacion-realto.pdf
-        ├── roadmap-tokenizacion-inmuebles.pdf
+    └── tokenizacion/   # Guía de tokenización (ver §9)
+        ├── guia-tokenizacion-realto.pdf
         └── src/        # Fuente HTML + build.py que genera los documentos
 ```
 
@@ -181,14 +180,7 @@ Palermo · Q4 2026" es un compromiso, no una afirmación regulatoria).
 
 ## 9. Documentos vivos de tokenización
 
-`docs/tokenizacion/` guarda la **guía única** `guia-tokenizacion-realto.pdf` (03/12/2026, fuente `src/guia.body.html`): une el informe, el road map y la estrategia, con los mercados comparados y el régimen argentino por dentro. Es el documento de formación del equipo. Los anteriores quedan como archivo:
-
-- **Informe completo** (`informe-tokenizacion-realto.pdf`): panorama de la
-  tokenización en el mundo y en Argentina, con casos reales verificados.
-- **Road map** (`roadmap-tokenizacion-inmuebles.pdf`): cómo tokenizar un
-  activo en Argentina en ocho pasos (desde que el dueño llega a realto hasta la
-  vida del activo), con ejemplos reales; el capítulo D cubre franquicias
-  (03/12/2026).
+`docs/tokenizacion/` guarda la **guía única** `guia-tokenizacion-realto.pdf` (03/12/2026, fuente `src/guia.body.html`): une el informe, el road map y la estrategia, con los mercados comparados y el régimen argentino por dentro. Es el documento de formación del equipo y el único documento de tokenización: el informe, el road map y la estrategia anteriores se borraron el 03/12/2026 (decisión del dueño).
 
 Reglas (decisión del dueño, sep 2026):
 

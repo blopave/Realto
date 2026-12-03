@@ -1,16 +1,8 @@
 # Documentos de tokenización
 
-**El documento principal es `guia-tokenizacion-realto.pdf`** («Tokenización, de punta a punta»), que une y reemplaza a los tres de abajo. Su fuente es `src/guia.body.html`; los otros tres `.body.html` quedan como archivo histórico.
+**El único documento es `guia-tokenizacion-realto.pdf`** («Tokenización, de punta a punta»): el mundo, Argentina, cómo se tokeniza un activo en ocho pasos, cómo se vende y qué significa para realto, con glosario, anexos y fuentes. Es la base de formación de quien se suma al equipo y respaldo para socios y asesores. Su fuente es `src/guia.body.html`, y `guia-tokenizacion-realto.html` es la versión lista para imprimir.
 
-Documentos anteriores, con la identidad de la marca (canon §1–3):
-
-| Archivo | Qué es | Para quién |
-| --- | --- | --- |
-| `informe-tokenizacion-realto.pdf` | Informe completo: qué es la tokenización, mercados, redes, Argentina, casos globales y locales, escenarios, preguntas de la gente, verificación. | Respaldo y referencia: socios, inversores, asesores. |
-| `estrategia-venta-inmuebles-tokenizados.pdf` | Estrategia de venta basada en la confianza verificable: oferta pública o privada, canales, públicos, competencia, mensaje, reglas de publicidad y plan. | El equipo de realto. Documento de trabajo interno. |
-| `roadmap-tokenizacion-inmuebles.pdf` | Guía de formación: cómo tokenizar un activo en Argentina en ocho pasos, con franquicias en el capítulo D, un repaso «Para recordar» por paso y las fuentes juntas en el anexo K. | Quien se suma al equipo de realto, y el dueño de un activo. |
-
-Los `.html` de esta carpeta son la versión lista para imprimir de cada PDF.
+El informe, el road map y la estrategia de venta anteriores se borraron el 03/12/2026: su contenido vive en la guía (y en el historial de git).
 
 ## Reglas
 
@@ -22,8 +14,8 @@ Los `.html` de esta carpeta son la versión lista para imprimir de cada PDF.
 
 ## Cómo actualizar
 
-0. **Fecha de corte.** Si se actualizan datos, cambiar `CORTE` en `src/build.py`: es la única fecha visible de los documentos y se refleja en los dos.
-1. Editar el contenido en `src/informe.body.html` o `src/roadmap.body.html`. Los estilos compartidos están en `src/base.css`, los de los diagramas del road map en `src/diagrams.css`, y los gráficos con datos en `src/charts.js`, cuyos datos están escritos en el propio archivo.
+0. **Fecha de corte.** Si se actualizan datos, cambiar `CORTE` en `src/build.py`: es la única fecha visible de los documentos y se refleja en todo el documento.
+1. Editar el contenido en `src/guia.body.html`. Los estilos están en `src/base.css`, la edición papel en `src/paper.css`, los diagramas en `src/diagrams.css`, y los gráficos con datos en `src/charts.js`, cuyos datos están escritos en el propio archivo.
 2. Generar los HTML desde la raíz del repo:
 
    ```
@@ -38,7 +30,7 @@ Los `.html` de esta carpeta son la versión lista para imprimir de cada PDF.
    Eso anota en `src/pages.json` dónde empieza cada capítulo. Después hay que
    volver a correr `build.py` y exportar los PDF otra vez. Si un cambio mueve
    páginas, se repite el ciclo hasta que `pages.json` no cambie.
-5. Actualizar la fecha de corte en la portada y, si cambió algún dato del informe de julio 2026, sumarlo a la parte "Verificación y cierre".
+5. Actualizar la fecha de corte en la portada y registrar en `VERIFICACION.md` cualquier dato nuevo o corregido.
 
 `src/build.py` es un script local para generar documentos. No es parte del sitio, que sigue sin build (canon §5).
 
@@ -48,7 +40,7 @@ Ver la sección "Pendiente" de la última auditoría en `VERIFICACION.md`.
 
 ## Notas de armado
 
-- El road map junta sus fuentes en un anexo final (modo `end` en `build.py`); el informe y la estrategia las dejan al cierre de cada capítulo.
+- La guía junta sus fuentes en el anexo G (modo `end` en `build.py`), agrupadas por capítulo.
 - **Páginas casi vacías:** después de exportar y paginar, `python3 src/viudas.py` marca en `src/tight.json` las secciones cuya última página queda con pocas líneas; `build.py` las aprieta (tres niveles). Repetir build → exportar → paginar → viudas hasta que no haya cambios.
 - **La guía va en edición papel** (`src/paper.css`, se activa con el tema `paper` en `build.py`): fondo blanco, texto en Source Serif 4 y títulos en Source Sans 3, títulos en azul tinta, ámbar como acento, figuras numeradas por capítulo (Figura 7.2) y tablas con filetes. Los documentos de archivo siguen en navy.
 - Para que el fondo navy cubra la página entera en el PDF, la impresión usa `color-scheme: light` (Chrome no pinta el fondo de `@page` en modo oscuro).
